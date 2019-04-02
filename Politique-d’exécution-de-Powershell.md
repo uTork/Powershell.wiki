@@ -18,7 +18,7 @@ Get-ExecutionPolicy -List
     - **MachinePolicy**: *portée du groupe d’utilisateurs pour tous les utilisateurs de la machine.*
        
                      
-### Les valeurs possibles de la politique sont:
+#### Les valeurs possibles de la politique sont:
     - **Restricted**: *on ne peut pas exécuter des scripts Powershell*
     - **AllSigned**: *pour s’exécuter les scripts doivent être signés par un éditeur de confiance.*
     - **RemoteSigned**: *les scripts écrits localement sont autorisés en revanche les scripts téléchargés doivent être signés par un éditeur de     confiance. Il est possible d’autoriser les scripts téléchargés et non signés en utilisant la cmdlet Unblock-File.*
