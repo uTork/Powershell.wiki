@@ -1,8 +1,7 @@
-## Envoi de courriel via SMTP
-
 Pour envoyer des courriels vous devez disposer d’un serveur SMTP pour les relayer vers le destinataire. Vous devez utiliser le serveur SMTP interne de votre client et faire autoriser le serveur sur laquelle vous exécuter le script.
 
 ### Pour envoyer un simple courriel
+
 ```Powershell
 $serveur = "relais.alcan.com"
 $port = "25"
@@ -15,6 +14,7 @@ $corp_du_message = "Ceci est le corp du message"
 Send-MailMessage -Body $corp_du_message -Encoding UTF8 -From $expediteur -To $destinataire -Subject $sujet-SmtpServer $serveur -Port $port -BodyAsHtml
 ```
 <br/>
+
 ### Envoyer un courriel avec pièce jointe à plusieurs destinataire
 ```Powershell
 $serveur = "relais.alcan.com"
@@ -29,6 +29,7 @@ $piece_jointe = "C:\power\fichier.zip"
 Send-MailMessage -Body $corp_du_message -Encoding UTF8 -From $expediteur -To $destinataire -Subject $sujet-SmtpServer $serveur -Port $port -Attachments $piece_jointe -BodyAsHtml
 ```
 <br/>
+
 ### Envoyer un courriel avec un tableau HTML 
 
 Dans cette exemple. Le script analyse les journaux des serveurs pour retrouver le numero d'évènement précis et de construire un tableau HTML.
@@ -96,6 +97,7 @@ $corp_du_message = $body
 Send-MailMessage -Body $corp_du_message -Encoding UTF8 -From $expediteur -To $destinataire -Subject $sujet-SmtpServer $serveur -Port $port -Attachments $piece_jointe -BodyAsHtml
 ```
 <br/>
+
 ### Envoyer un courriel aux utilisateur d'une unité d'organisation Active Directory
 ```Powershell
 
@@ -113,6 +115,7 @@ Send-MailMessage -Body $corp_du_message -Encoding UTF8 -From $expediteur -To $de
 
 ```
 <br/>
+
 ### Envoie de courriel aux membres d'un groupe de sécurité Active Directory
 ```Powershell
 #Liste des utilisateur d'un groupe
