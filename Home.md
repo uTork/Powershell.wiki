@@ -20,6 +20,7 @@
 |[Envoie de Courriel électronique via SMTP][courriel]|
 <br/>
 <br/>
+
 ### Les commandes de "Découverte" (très importantes)
 
 | Commande | Description |
@@ -42,11 +43,13 @@
 | [Copie][Copie_dossier] | [Copie][Copie_fichier] |
 | [Déplacement][Déplacement_dossier] |[Déplacement][Déplacement_fichier]|
 <br/> 
+
 ### Le boucles Foreach Object (foreach loop)
 
 |[Exemple 1][Exemple 1 lien] | [Exemple 2][Exemple 2 lien] | [Exemple 3][Exemple 1 lien] |
 | ------- | ------- | ------- |
-<br/>  
+<br/>
+  
 ### Le registre de Windows
 
 
@@ -63,12 +66,14 @@
 |[Administration du registre à distance (remote registry)][Administration du registre à distance (remote registry)]|
   
 <br/>  
+
 ### Gestion des disques et partitions (Windows 8, 2012 et +)
 
 |[Afficher les partitions][Afficher les partitions]|[Créer une partition][Créer une partition]|[Redimensionner les partitions][Redimensionner les partitions]|[Supprimer une partitions][Supprimer une partitions]|[Partition à distance][Partition à distance]|
 | ------------ | ------------ | ----------- | --------- | ------------|
 
 <br/>  
+
 ### Gestion des partages
 
 | Ordinateur Locale | Ordinateur Distant |
@@ -83,6 +88,7 @@
 |[Suppression de permissions][Suppression de permissions local]|[Suppression de permissions][Suppression de permissions distant]|
 
 <br/>  
+
 ### Gestion des utilisateurs et groupes locaux à distance et localement (Windows 8, 2012 et +)
 
 | Utilisateur | Groupe |
@@ -97,6 +103,7 @@
 ||[Retirer un membres à un groupe][Retirer un membres à un groupe]|
 
 <br/>  
+
 ### Envoie de Courriel électronique via SMTP
 | Exemples |
 | -------- |
