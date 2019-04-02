@@ -53,6 +53,7 @@ foreach($serveur in $liste_de_serveur){
 
 ```
 <br/>
+
 ## Exemple 2
 
 Nous allons créé un dossier pour chaque utilisateur basé sur son nom d'utilisateur dans le fichier texte.
