@@ -31,6 +31,7 @@
 |[Get-Module][get_module]| Liste les modules chargés en mémoire|
   
 <br/>  
+
 ### Opération sur les fichiers et dossiers
 
 | Dossier | Fichier |
