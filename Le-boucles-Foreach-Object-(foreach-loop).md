@@ -3,7 +3,8 @@
 ### Exemple: Une liste de serveur dans un fichier texte.
 
 <br/>
-#### Exemple 1
+
+## Exemple 1
 
 Nous voulons vérifier que le dossier Windows existe bien sur le disque c:\ des serveurs.
 
