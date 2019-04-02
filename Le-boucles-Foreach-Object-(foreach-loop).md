@@ -1,5 +1,5 @@
-### Ils servent à effectuer des opérations sur des collections d'élément. 
-### Exemple: Une liste de serveur dans un fichier texte.
+Ils servent à effectuer des opérations sur des collections d'élément. 
+Exemple: Une liste de serveur dans un fichier texte.
 
 <br/>
 
@@ -53,7 +53,7 @@ foreach($serveur in $liste_de_serveur){
 
 ```
 <br/>
-#### Exemple 2
+## Exemple 2
 
 Nous allons créé un dossier pour chaque utilisateur basé sur son nom d'utilisateur dans le fichier texte.
 
@@ -96,7 +96,8 @@ foreach($utilisateur in $liste_utilisateurs){
 }
 ```
 <br/>
-#### Exemple 3
+
+## Exemple 3
 
 Nous allons créé des dossiers utilisateurs basé sur la samaccount name de l'usager AD
 ```Powershell
