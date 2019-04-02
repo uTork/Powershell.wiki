@@ -5,12 +5,12 @@ Pour exécuter des scripts Powershell (i.e. fichier ps1) sur une machine, il fau
 Set-ExecutionPolicy Unrestricted
 ```
 
-### Pour connaître la politique d’exécution des scripts powershell sur une machine, il faut exécuter:
+#### Pour connaître la politique d’exécution des scripts powershell sur une machine, il faut exécuter:
 ```powershell
 Get-ExecutionPolicy -List
 ```
        
-### Les informations indiquées permettent de savoir quelle est la politique d’exécution suivant une portée (i.e. scope):
+#### Les informations indiquées permettent de savoir quelle est la politique d’exécution suivant une portée (i.e. scope):
     - **Process**: *portée du processus Powershell*
     - **CurrentUser**: *portée de l’utilisateur actuel*
     - **LocalMachine**: *portée pour tous les utilisateurs de la machine*
