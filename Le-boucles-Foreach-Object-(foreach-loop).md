@@ -1,5 +1,4 @@
-## Les boucles FOREACH
-#### Ils servent à effectuer des opérations sur des collections d'élément. 
+### Ils servent à effectuer des opérations sur des collections d'élément. 
 ### Exemple: Une liste de serveur dans un fichier texte.
 
 <br/>
