@@ -1,5 +1,3 @@
-# Base de registre Windows
-
 ### Lister les clés du registre 
 Les commandes suivantes permettent d'afficher les clé des ruches. (-recurse pour afficher les sous-clés) 
     
