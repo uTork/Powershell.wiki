@@ -7,10 +7,9 @@
 - [Politique d'éxécution (à configurer avant de commencer à travailler en powershell)](<https://github.com/uTork/PowerShell/wiki/Politique-d%E2%80%99ex%C3%A9cution-de-Powershell>)
 <br/>
 
-### Le Wiki
-
-|[Les  commandes de Découverte][Découverte]|
+| Le Wiki |
 | ---------------------------------------- |
+|[Les  commandes de Découverte][Découverte]|
 |[Opération sur les fichiers et dossiers][operation]|
 |[Le boucles Foreach Object][foreach]|
 |[Le registre Windows][registre]|
