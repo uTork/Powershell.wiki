@@ -1,7 +1,7 @@
 
 ***
 ## WIKI d'utilisation de Powershell
-#### Les Prérequis
+### Les Prérequis
 
 - [Suivre la formation certifié Microsoft PowerShell Basic](https://www.edx.org/course/windows-powershell-basics-1)
 - [Politique d'éxécution (à configurer avant de commencer à travailler en powershell)](<https://github.com/uTork/PowerShell/wiki/Politique-d%E2%80%99ex%C3%A9cution-de-Powershell>)
@@ -20,7 +20,7 @@
 |[Envoie de Courriel électronique via SMTP][courriel]|
 <br/>
 <br/>
-#### Les commandes de "Découverte" (très importantes)
+### Les commandes de "Découverte" (très importantes)
 
 | Commande | Description |
 | -------- | ----------- |
@@ -31,7 +31,7 @@
 |[Get-Module][get_module]| Liste les modules chargés en mémoire|
   
 <br/>  
-#### Opération sur les fichiers et dossiers
+### Opération sur les fichiers et dossiers
 
 | Dossier | Fichier |
 | ------- | ------- |
@@ -41,12 +41,12 @@
 | [Copie][Copie_dossier] | [Copie][Copie_fichier] |
 | [Déplacement][Déplacement_dossier] |[Déplacement][Déplacement_fichier]|
 <br/> 
-#### Le boucles Foreach Object (foreach loop)
+### Le boucles Foreach Object (foreach loop)
 
 |[Exemple 1][Exemple 1 lien] | [Exemple 2][Exemple 2 lien] | [Exemple 3][Exemple 1 lien] |
 | ------- | ------- | ------- |
 <br/>  
-#### Le registre de Windows
+### Le registre de Windows
 
 
 |Fonctions|
@@ -62,13 +62,13 @@
 |[Administration du registre à distance (remote registry)][Administration du registre à distance (remote registry)]|
   
 <br/>  
-#### Gestion des disques et partitions (Windows 8, 2012 et +)
+### Gestion des disques et partitions (Windows 8, 2012 et +)
 
 |[Afficher les partitions][Afficher les partitions]|[Créer une partition][Créer une partition]|[Redimensionner les partitions][Redimensionner les partitions]|[Supprimer une partitions][Supprimer une partitions]|[Partition à distance][Partition à distance]|
 | ------------ | ------------ | ----------- | --------- | ------------|
 
 <br/>  
-#### Gestion des partages
+### Gestion des partages
 
 | Ordinateur Locale | Ordinateur Distant |
 | ----------------- | ------------------ |
@@ -82,7 +82,7 @@
 |[Suppression de permissions][Suppression de permissions local]|[Suppression de permissions][Suppression de permissions distant]|
 
 <br/>  
-#### Gestion des utilisateurs et groupes locaux à distance et localement (Windows 8, 2012 et +)
+### Gestion des utilisateurs et groupes locaux à distance et localement (Windows 8, 2012 et +)
 
 | Utilisateur | Groupe |
 | ----------- | ------ |
@@ -96,7 +96,7 @@
 ||[Retirer un membres à un groupe][Retirer un membres à un groupe]|
 
 <br/>  
-#### Envoie de Courriel électronique via SMTP
+### Envoie de Courriel électronique via SMTP
 | Exemples |
 | -------- |
 |[Courriel simple][Courriel1]|
