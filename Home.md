@@ -6,9 +6,8 @@
 - [Suivre la formation certifié Microsoft PowerShell Basic](https://www.edx.org/course/windows-powershell-basics-1)
 - [Politique d'éxécution (à configurer avant de commencer à travailler en powershell)](<https://github.com/uTork/PowerShell/wiki/Politique-d%E2%80%99ex%C3%A9cution-de-Powershell>)
 <br/>
-<br/>
 
-#### Le Wiki
+### Le Wiki
 
 |[Les  commandes de Découverte][Découverte]|
 | ---------------------------------------- |
