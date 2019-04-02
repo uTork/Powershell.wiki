@@ -10,7 +10,8 @@ Set-ExecutionPolicy Unrestricted
 Get-ExecutionPolicy -List
 ```
        
-#### Les informations indiquées permettent de savoir quelle est la politique d’exécution suivant une portée (i.e. scope):
+#### Les informations indiquées permettent de savoir quelle est la politique d’exécution suivant une portée (i.e. scope)
+
     **Process**: *portée du processus Powershell*
     **CurrentUser**: *portée de l’utilisateur actuel*
     **LocalMachine**: *portée pour tous les utilisateurs de la machine*
@@ -18,7 +19,7 @@ Get-ExecutionPolicy -List
     **MachinePolicy**: *portée du groupe d’utilisateurs pour tous les utilisateurs de la machine.*
        
                      
-#### Les valeurs possibles de la politique sont:
+#### Les valeurs possibles de la politique sont
     **Restricted**: *on ne peut pas exécuter des scripts Powershell*
     **AllSigned**: *pour s’exécuter les scripts doivent être signés par un éditeur de confiance.*
     **RemoteSigned**: *les scripts écrits localement sont autorisés en revanche les scripts téléchargés doivent être signés par un éditeur de     confiance. Il est possible d’autoriser les scripts téléchargés et non signés en utilisant la cmdlet Unblock-File.*
