@@ -22,7 +22,7 @@ $dns_server = "8.8.8.8,8.8.4.4"
 Remove-NetIPAddress -InterfaceAlias $nic_name -Confirm:$false
 
 # Configuration de l'adresse ip, du masque de sous réseau et de la gateway
-Set-NetIPAddress -InterfaceAlias $nic_name -IPAddress $ip -AddressFamily IPv4 -DefaultGateway $gateway -PrefixLength $subnetmask_bits
+New-NetIPAddress -InterfaceAlias $nic_name -IPAddress $ip -AddressFamily IPv4 -DefaultGateway $gateway -PrefixLength $subnetmask_bits
 
 # Configuration des serveurs DNS 
 Set-DnsClientServerAddress -InterfaceAlias $nic_name -ServerAddresses $dns_server
