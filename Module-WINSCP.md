@@ -1,6 +1,6 @@
 This module use the Winscp assembly. You dont have to install any other software. The module give all the winscp functionnality.
 
-prerequisites: **Powershell 5.1**
+Prerequisites: **Powershell 5.1**
 
 Module installation:
 ```Powershell
