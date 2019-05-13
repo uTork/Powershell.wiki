@@ -47,7 +47,20 @@ $protocole = "SFTP"
 ### Options session. Contain all connexion information
 $session_options = New-WinSCPSessionOption -HostName $srv -Credential $credential -FtpMode $ftpmode -PortNumber $port -Protocol $protocole -SshHostKeyFingerprint $sshkeyfingerprint 
 
-### Active Connexion to SFTP Server SFTP
+# Active Connexion to SFTP Server SFTP
 $connexion = New-WinSCPSession -SessionOption $session_options -SessionLogPath $log
+```
+Upload files to the server
+```Powershell
+# upload folder
+$upload = "C:\power\upload\"
+
+$files_list = (Get-ChildItem -path $upload -Recurse).fullname
+
+foreach($file in $files_list){
+
+Send-WinSCPItem -LocalPath $file -WinSCPSession $connexion
+
+}
 ```
 
