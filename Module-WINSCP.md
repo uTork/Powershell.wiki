@@ -69,3 +69,7 @@ Receive-WinSCPItem -RemotePath $file -WinSCPSession $connexion -LocalPath $downl
 
 }
 ```
+Close the Winscp SFTP connexion
+```Powershell
+Remove-WinSCPSession $connexion
+```
