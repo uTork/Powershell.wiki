@@ -17,12 +17,6 @@ $log_folder = "c:\power\"
 # Log files
 $log = $log_folder + "log_" + $date_log + ".txt"
 
-# Download folder
-$download = "C:\power\download\"
-
-# upload folder
-$upload = "C:\power\upload\"
-
 # SFTP server address or hostname
 $srv = "192.168.174.134"
 
@@ -43,11 +37,10 @@ $sshkeyfingerprint = "ssh-ed25519 256 dXJkkP6V2VVmyfy1TxYQlbQsrhXbbayq/cws8jwMz2
 # Protocole 
 $protocole = "SFTP"
 
-
-### Options session. Contain all connexion information
+# Winscp Session options
 $session_options = New-WinSCPSessionOption -HostName $srv -Credential $credential -FtpMode $ftpmode -PortNumber $port -Protocol $protocole -SshHostKeyFingerprint $sshkeyfingerprint 
 
-# Active Connexion to SFTP Server SFTP
+# Active Connexion to SFTP Server
 $connexion = New-WinSCPSession -SessionOption $session_options -SessionLogPath $log
 ```
 Upload files to the server
@@ -63,4 +56,16 @@ Send-WinSCPItem -LocalPath $file -WinSCPSession $connexion
 
 }
 ```
+Download files from the server
+```Powershell
+# Download folder
+$download = "C:\power\download\"
 
+$download_list = (Get-WinSCPChildItem -WinSCPSession $connexion).FullName
+
+foreach($file in $download_list){
+
+Receive-WinSCPItem -RemotePath $file -WinSCPSession $connexion -LocalPath $download
+
+}
+```
