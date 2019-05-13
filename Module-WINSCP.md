@@ -1,8 +1,53 @@
-Description: This module use the Winscp assembly. You dont have to install any other software. The module give all the winscp functionnality.
+This module use the Winscp assembly. You dont have to install any other software. The module give all the winscp functionnality.
 
+prerequisites: Powershell 5.1
 
 Module installation:
 ```Powershell
-Get-childitem
+install-module -name winscp
+```
+
+Create Secure FTP connexion
+```Powershell
+# Formated date for log filename
+$date_log = (get-date).tostring("ddMMyyyy")
+# Log  Folder
+$log_folder = "c:\power\"
+
+# Log files
+$log = $log_folder + "log_" + $date_log + ".txt"
+
+# Download folder
+$download = "C:\power\download\"
+
+# upload folder
+$upload = "C:\power\upload\"
+
+# SFTP server address or hostname
+$srv = "192.168.174.134"
+
+# Port TCP/IP
+$port = "22"
+
+# FTP username and password
+$username = "test"                                                                                              
+$password = ConvertTo-SecureString "password" -AsPlainText -Force                                                 
+$credential = New-Object -typename System.Management.Automation.PSCredential -argumentlist $username, $password
+
+# FTP mode 
+$ftpmode = "passive"
+
+# SSHHOSTKEYFINGERPRINT Extracted from a previous connexion with Winscp GUI
+$sshkeyfingerprint = "ssh-ed25519 256 dXJkkP6V2VVmyfy1TxYQlbQsrhXbbayq/cws8jwMz2Q="
+
+# Protocole 
+$protocole = "SFTP"
+
+
+### Options session. Contain all connexion information
+$session_options = New-WinSCPSessionOption -HostName $srv -Credential $credential -FtpMode $ftpmode -PortNumber $port -Protocol $protocole -SshHostKeyFingerprint $sshkeyfingerprint 
+
+### Active Connexion to SFTP Server SFTP
+$connexion = New-WinSCPSession -SessionOption $session_options -SessionLogPath $log
 ```
 
