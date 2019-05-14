@@ -6,6 +6,10 @@ $cred= New-Object System.Management.Automation.PSCredential ("administrator",$pa
 
 Enter-PSSession -ComputerName $computer -Credential $cred
 ```
+### Set the execution polcy to unrestricted. Needed to use the module from microsoft repository
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+```
 
 ### Configure static ip address
 ```Powershell
