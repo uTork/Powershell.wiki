@@ -9,7 +9,7 @@ Install-Module -name NTFSSecurity
 Add NTFS permission to a specific folder
 ```Powershell
 # Folder 
-$folder = "c:\power\it_share"
+$folder = "\\server01\it_share"
 
 # Access Right (Read,Modify,FullControl)
 $right = "read"
@@ -24,7 +24,7 @@ Add-NTFSAccess –Path $folder –Account $account –AccessRights $right -Appli
 Add NTFS permission to a specific file
 ```Powershell
 # File 
-$file = "c:\power\it_share\atome.txt"
+$file = "\\server01\it_share\atome.txt"
 
 # Access Right (Read,Modify,FullControl)
 $right = "modify"
@@ -50,7 +50,7 @@ Get-NTFSAccess –Path $source | Add-NTFSAccess -path $destination
 
 ## Scripts exemples
 
-Disaster recovery: This script restore the NTFS permission to default owner on the home folder of the user.
+**Disaster recovery**: This script restore the NTFS permission to default owner on the home folder of the user.
                    I get the username from the name of the user home folder. 
 ```Powershell
 # Home folder root
