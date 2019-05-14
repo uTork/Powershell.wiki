@@ -2,11 +2,13 @@
 ```Powershell
 $computer = "192.168.0.119"
 $password = ConvertTo-SecureString "Password9999" -AsPlainText -Force
-$cred= New-Object System.Management.Automation.PSCredential ("administrator",$password)
+$username = "administrator"
+$cred= New-Object System.Management.Automation.PSCredential ($username,$password)
 
 Enter-PSSession -ComputerName $computer -Credential $cred
 ```
-### Set the execution polcy to unrestricted. Needed to use the module from microsoft repository
+### Set the execution polcy to unrestricted. 
+Needed to use the module from online microsoft repository. Execute only once.
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
