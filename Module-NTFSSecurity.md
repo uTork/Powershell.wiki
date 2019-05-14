@@ -17,7 +17,7 @@ $right = "read"
 # Active Directory Users and Groups
 $account = @("alec.wyatt","barrett.nunez")
 
-# Command to change the NTFS property of the folder
+# Command to Add the NTFS permission to the folder
 Add-NTFSAccess –Path $folder –Account $account –AccessRights $right
 ```
 
