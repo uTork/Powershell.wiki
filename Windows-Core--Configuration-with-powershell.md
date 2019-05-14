@@ -1,4 +1,4 @@
-### Entrer dans la session du serveur Windows Core
+### Open powershell remote session Windows Core
 ```Powershell
 $computer = "192.168.0.119"
 $password = ConvertTo-SecureString "Password9999" -AsPlainText -Force
@@ -7,10 +7,9 @@ $cred= New-Object System.Management.Automation.PSCredential ("administrator",$pa
 Enter-PSSession -ComputerName $computer -Credential $cred
 ```
 
-### Configurer l'adresse IP statique du serveur.
+### Configure static ip address
 ```Powershell
-# Configurer l'adresse IP comme statique.
-
+# ip configuration
 $nic_name = "Ethernet"
 $ip = "192.168.0.119"
 $ip_family = "IPV4"
@@ -18,12 +17,12 @@ $subnetmask_bits = "24"
 $gateway = "192.168.0.1"
 $dns_server = "8.8.8.8,8.8.4.4"
 
-# Supression de l'ancienne adresse IP/DHCP
+# Remove old ip address
 Remove-NetIPAddress -InterfaceAlias $nic_name -Confirm:$false
 
-# Configuration de l'adresse ip, du masque de sous réseau et de la gateway
+# Create the new ip address
 New-NetIPAddress -InterfaceAlias $nic_name -IPAddress $ip -AddressFamily IPv4 -DefaultGateway $gateway -PrefixLength $subnetmask_bits
 
-# Configuration des serveurs DNS 
+# Set DNS server
 Set-DnsClientServerAddress -InterfaceAlias $nic_name -ServerAddresses $dns_server
 ```
