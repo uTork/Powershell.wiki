@@ -26,3 +26,10 @@ New-NetIPAddress -InterfaceAlias $nic_name -IPAddress $ip -AddressFamily IPv4 -D
 # Set DNS server
 Set-DnsClientServerAddress -InterfaceAlias $nic_name -ServerAddresses $dns_server
 ```
+
+### Run windows update and install update
+
+Install windows update module from powershell Gallery Repository
+```Powershell
+install-module -name pswindowsupdate
+```
