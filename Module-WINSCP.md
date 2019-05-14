@@ -15,7 +15,7 @@ $date_log = (get-date).tostring("ddMMyyyy")
 # Log  Folder
 $log_folder = "c:\power\"
 
-# Log filename with date
+# Log path with filename
 $log = $log_folder + "log_" + $date_log + ".txt"
 
 # SFTP server address or hostname
