@@ -17,8 +17,8 @@ $right = "read"
 # Active Directory Users and Groups
 $account = @("alec.wyatt","barrett.nunez")
 
-# Command to Add the NTFS permission to the folder
-Add-NTFSAccess –Path $folder –Account $account –AccessRights $right
+# Add the NTFS permission to the folder and -appliesto is dynamic when you type the command
+Add-NTFSAccess –Path $folder –Account $account –AccessRights $right -AppliesTo SubfoldersOnly
 ```
 
 Add NTFS permission to a specific file
@@ -46,4 +46,31 @@ $destination = "c:\intel\it_new_share"
 
 # Set permission from the source and apply NTFS permission to the destination
 Get-NTFSAccess –Path $source | Add-NTFSAccess -path $destination
+```
+
+## Scripts exemples
+
+Disaster recovery: This script restore the NTFS permission to default owner on the home folder of the user.
+                   I get the username from the name of the user home folder. 
+```Powershell
+# Home folder root
+$home_folder = "\\server01\home\"
+
+# Create a list of user home folder
+$users_home_list = Get-ChildItem -path $home_folder 
+
+# Set the ownership
+foreach($user_home in $users_home_list){
+    
+    # Extract the username from the folder name
+    $user =   $user_home.name
+    # Path of the user home folder
+    $user_home_path =  $user_home.fullname
+
+    # Add user as the owner of the folder
+    Set-NTFSOwner -Account $user -Path $user_home_path
+
+    # Add the user Full control permission on the folder
+    Add-NTFSAccess –Account $user –path $user_home_path –AccessRights FullControl
+}
 ```
