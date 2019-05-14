@@ -6,7 +6,7 @@ Module installation:
 ```Powerhsell
 Install-Module -name NTFSSecurity
 ```
-Add NTFS permission to a specific folder
+Add NTFS permission on a specific folder
 ```Powershell
 # Folder 
 $folder = "\\server01\it_share"
@@ -21,7 +21,7 @@ $account = @("alec.wyatt","barrett.nunez")
 Add-NTFSAccess –Path $folder –Account $account –AccessRights $right -AppliesTo SubfoldersOnly
 ```
 
-Add NTFS permission to a specific file
+Add NTFS permission on a specific file
 ```Powershell
 # File 
 $file = "\\server01\it_share\atome.txt"
