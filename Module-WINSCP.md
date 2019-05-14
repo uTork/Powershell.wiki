@@ -7,7 +7,7 @@ Module installation:
 install-module -name winscp
 ```
 
-Create Secure FTP connexion
+Create SFTP connexion
 ```Powershell
 # Formated date for log filename
 $date_log = (get-date).tostring("ddMMyyyy")
@@ -24,7 +24,7 @@ $srv = "192.168.174.134"
 # Port TCP/IP
 $port = "22"
 
-# FTP username and password
+# SFTP username and password
 $username = "test"                                                                                              
 $password = ConvertTo-SecureString "password" -AsPlainText -Force                                                 
 $credential = New-Object -typename System.Management.Automation.PSCredential -argumentlist $username, $password
