@@ -11,10 +11,11 @@ Create Secure FTP connexion
 ```Powershell
 # Formated date for log filename
 $date_log = (get-date).tostring("ddMMyyyy")
+
 # Log  Folder
 $log_folder = "c:\power\"
 
-# Log files
+# Log filename with date
 $log = $log_folder + "log_" + $date_log + ".txt"
 
 # SFTP server address or hostname
