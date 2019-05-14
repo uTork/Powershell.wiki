@@ -35,3 +35,15 @@ $account = @("alec.wyatt","barrett.nunez")
 # Command to change the NTFS property of the folder
 Add-NTFSAccess –Path $file –Account $account –AccessRights $right
 ```
+
+Copy NTFS permission from source to destination folder
+```Powershell
+# Source folder
+$source = "c:\power\it_share"
+
+# Destination folder
+$destination = "c:\intel\it_new_share"
+
+# et permission from the source and apply NTFS permission to the destination
+Get-NTFSAccess –Path $source | Add-NTFSAccess -path $destination
+```
