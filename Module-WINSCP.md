@@ -29,13 +29,13 @@ $username = "test"
 $password = ConvertTo-SecureString "password" -AsPlainText -Force                                                 
 $credential = New-Object -typename System.Management.Automation.PSCredential -argumentlist $username, $password
 
-# FTP mode 
+# FTP mode (passive,active)
 $ftpmode = "passive"
 
 # SSHHOSTKEYFINGERPRINT Extracted from a previous connexion with Winscp GUI
 $sshkeyfingerprint = "ssh-ed25519 256 dXJkkP6V2VVmyfy1TxYQlbQsrhXbbayq/cws8jwMz2Q="
 
-# Protocole 
+# Protocole (FTP,SFTP)
 $protocole = "SFTP"
 
 # Winscp Session options
