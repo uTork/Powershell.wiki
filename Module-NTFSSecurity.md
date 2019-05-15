@@ -65,7 +65,7 @@ $account = @("alec.wyatt","barrett.nunez")
 remove-NTFSAccess –Path $file –Account $account –AccessRights $right
 ```
 
-#### Copy NTFS rights from source to destination folder
+#### Copy NTFS rights from source to destination
 ```Powershell
 # Source folder
 $source = "c:\power\it_share"
