@@ -2,11 +2,11 @@ Windows PowerShell Module for managing file and folder security on NTFS volumes
 
 Prerequisites: **Powershell 5.1**
 
-Module installation:
+###Module installation:
 ```Powerhsell
 Install-Module -name NTFSSecurity
 ```
-Add NTFS permission on a specific folder
+###Add NTFS permission on a specific folder
 ```Powershell
 # Folder 
 $folder = "\\server01\it_share"
@@ -20,8 +20,22 @@ $account = @("alec.wyatt","barrett.nunez")
 # Add the NTFS permission to the folder and -appliesto is dynamic when you type the command
 Add-NTFSAccess –Path $folder –Account $account –AccessRights $right -AppliesTo SubfoldersOnly
 ```
+###Remove NTFS permission on a Folder
+```Powershell
+# Folder 
+$folder = "\\server04\it_share"
 
-Add NTFS permission on a specific file
+# Access Right (Read,Modify,FullControl)
+$right = "read"
+
+# Active Directory Users and Groups
+$account = @("alec.wyatt","barrett.nunez")
+
+# Remove NTFS Right
+Add-NTFSAccess –Path $folder –Account $account –AccessRights $right
+```
+
+###Add NTFS permission on a specific file
 ```Powershell
 # File 
 $file = "\\server01\it_share\atome.txt"
@@ -36,7 +50,22 @@ $account = @("alec.wyatt","barrett.nunez")
 Add-NTFSAccess –Path $file –Account $account –AccessRights $right
 ```
 
-Copy NTFS permission from source to destination folder
+###Remove NTFS permission on a specific file
+```Powershell
+# File 
+$file = "\\server01\it_share\atome.txt"
+
+# Access Right (Read,Modify,FullControl)
+$right = "modify"
+
+# Active Directory Users and Groups
+$account = @("alec.wyatt","barrett.nunez")
+
+# Command to change the NTFS property of the folder
+remove-NTFSAccess –Path $file –Account $account –AccessRights $right
+```
+
+###Copy NTFS permission from source to destination folder
 ```Powershell
 # Source folder
 $source = "c:\power\it_share"
