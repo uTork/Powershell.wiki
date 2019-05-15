@@ -6,7 +6,7 @@ Prerequisites: **Powershell 5.1**
 ```Powerhsell
 Install-Module -name NTFSSecurity
 ```
-### Add NTFS permission on a specific folder
+#### Add NTFS permission on a specific folder
 ```Powershell
 # Folder 
 $folder = "\\server01\it_share"
@@ -35,7 +35,7 @@ $account = @("alec.wyatt","barrett.nunez")
 Add-NTFSAccess –Path $folder –Account $account –AccessRights $right
 ```
 
-###Add NTFS permission on a specific file
+#### Add NTFS permission on a specific file
 ```Powershell
 # File 
 $file = "\\server01\it_share\atome.txt"
@@ -50,7 +50,7 @@ $account = @("alec.wyatt","barrett.nunez")
 Add-NTFSAccess –Path $file –Account $account –AccessRights $right
 ```
 
-###Remove NTFS permission on a specific file
+#### Remove NTFS permission on a specific file
 ```Powershell
 # File 
 $file = "\\server01\it_share\atome.txt"
@@ -65,7 +65,7 @@ $account = @("alec.wyatt","barrett.nunez")
 remove-NTFSAccess –Path $file –Account $account –AccessRights $right
 ```
 
-###Copy NTFS permission from source to destination folder
+#### Copy NTFS permission from source to destination folder
 ```Powershell
 # Source folder
 $source = "c:\power\it_share"
