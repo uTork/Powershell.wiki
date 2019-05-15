@@ -7,10 +7,10 @@ Prerequisites: **Powershell 5.1**
 Install-Module -name NTFSSecurity
 ```
 #### Display NTFS right on a file or folder
-`Powershell
+```Powershell
 # Folder for ntfs right scan
 $file_or_folder = "\\srv-world01\it_share"
-
+```
 Get-NTFSSecurityDescriptor -Path $file_or_folder | Select-Object -ExpandProperty SecurityDescriptor |  Select-Object -ExpandProperty Access | format-table
 `
 
