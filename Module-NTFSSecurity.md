@@ -2,11 +2,11 @@ Windows PowerShell Module for managing file and folder security on NTFS volumes
 
 Prerequisites: **Powershell 5.1**
 
-## Module installation:
+### Module installation:
 ```Powerhsell
 Install-Module -name NTFSSecurity
 ```
-###Add NTFS permission on a specific folder
+### Add NTFS permission on a specific folder
 ```Powershell
 # Folder 
 $folder = "\\server01\it_share"
