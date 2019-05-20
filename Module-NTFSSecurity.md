@@ -15,7 +15,7 @@ Get-NTFSSecurityDescriptor -Path $file_or_folder | Select-Object -ExpandProperty
 ```
 
 
-#### Add NTFS rights on a specific folder
+#### Add NTFS rights on a folder
 ```Powershell
 # Folder 
 $folder = "\\server01\it_share"
@@ -29,7 +29,7 @@ $account = @("alec.wyatt","barrett.nunez")
 # Add the NTFS permission to the folder and -appliesto is dynamic when you type the command
 Add-NTFSAccess –Path $folder –Account $account –AccessRights $right -AppliesTo SubfoldersOnly
 ```
-#### Remove NTFS rights on a Folder
+#### Remove NTFS rights on a folder
 ```Powershell
 # Folder 
 $folder = "\\server04\it_share"
