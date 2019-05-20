@@ -86,7 +86,7 @@ $destination = "\\server05\it_new_share"
 Get-NTFSAccess –Path $source | Add-NTFSAccess -path $destination
 ```
 
-#### Scripts exemples
+### Scripts exemples
 
 **NTFS Disaster recovery**: This script restore the NTFS permission to default owner on the home folder of the user.
                    I get the username from the name of the user home folder. 
