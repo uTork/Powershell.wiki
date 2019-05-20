@@ -41,7 +41,7 @@ $right = "read"
 $account = @("alec.wyatt","barrett.nunez")
 
 # Remove NTFS Right
-Add-NTFSAccess –Path $folder –Account $account –AccessRights $right
+Remove-NTFSAccess –Path $folder –Account $account –AccessRights $right
 ```
 
 #### Add NTFS rights on a specific file
