@@ -44,7 +44,7 @@ $account = @("alec.wyatt","barrett.nunez")
 Remove-NTFSAccess –Path $folder –Account $account –AccessRights $right
 ```
 
-#### Add NTFS rights on a specific file
+#### Add NTFS rights on a file
 ```Powershell
 # File 
 $file = "\\server01\it_share\atome.txt"
@@ -59,7 +59,7 @@ $account = @("alec.wyatt","barrett.nunez")
 Add-NTFSAccess –Path $file –Account $account –AccessRights $right
 ```
 
-#### Remove NTFS right on a specific file
+#### Remove NTFS right on a file
 ```Powershell
 # File 
 $file = "\\server01\it_share\atome.txt"
