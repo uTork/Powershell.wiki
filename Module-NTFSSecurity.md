@@ -11,7 +11,7 @@ Install-Module -name NTFSSecurity
 # Folder for ntfs right scan
 $file_or_folder = "\\srv-world01\it_share"
 
-Get-NTFSSecurityDescriptor -Path $file_or_folder | Select-Object -ExpandProperty SecurityDescriptor |  Select-Object -ExpandProperty Access | format-table
+Get-NTFSAccess -Path $file_or_folder
 ```
 
 
