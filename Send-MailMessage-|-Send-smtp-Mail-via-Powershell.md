@@ -25,7 +25,7 @@ $MailBody = "You Receive mmy mail"
 $Attachments "c:\download\game.zip"
 
 
-Send-MailMessage -Body $MailBody -Encoding UTF8 -From $expediteur -To $destinataire -Subject $subject -SmtpServer $server -Port $port -Attachments $Attachments -BodyAsHtml
+Send-MailMessage -Body $MailBody -Encoding UTF8 -From $recipient -To $sender -Subject $subject -SmtpServer $server -Port $port -Attachments $Attachments -BodyAsHtml
 ```
 
 ## Send mail with HTML Body created custom.
