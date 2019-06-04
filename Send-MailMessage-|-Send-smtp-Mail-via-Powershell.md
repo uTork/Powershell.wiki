@@ -11,7 +11,7 @@ $subject = "TEST"
 $MailBody = "You Receive mmy mail"
 
 
-Send-MailMessage -Body $MailBody -Encoding UTF8 -From $expediteur -To $destinataire -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
+Send-MailMessage -Body $MailBody -Encoding UTF8 -From $sender -To $recipient -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
 ```
 
 ## Send mail with attachements
