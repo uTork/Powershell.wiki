@@ -1,3 +1,6 @@
+Prerequesites: SMTP Server
+
+
 ## Send simple email
 ```Powershell
 $server = "relais.alcan.com"
