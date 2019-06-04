@@ -91,3 +91,18 @@ $MailBody = $body
 #Envoie du Courriel
 Send-MailMessage -Body $MailBody -Encoding UTF8 -From $sender -To $recipient -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
 ```
+
+## Send Mail to member of Active Directory Organization Unit
+```Powershell
+# Mail address of the user of the Orgasnization Unit
+$to = (get-aduser -Filter * -SearchBase "OU=employer,OU=alcan,DC=alcan,DC=com" -Properties *).EmailAddress
+
+$server = "relais.alcan.com"
+$port = "25"
+$subject = "Mail Active Directory"
+$MailBody = "Ceci est le corp du message"
+$from = "powershell@alcan.com"
+
+
+Send-MailMessage -Body $MailBodye -Encoding UTF8 -From $from -To $to -Subject $subject-SmtpServer $server -Port $port -BodyAsHtml
+```
