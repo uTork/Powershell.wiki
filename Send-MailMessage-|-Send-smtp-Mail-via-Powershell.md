@@ -104,5 +104,20 @@ $MailBody = "Mail to OU member"
 $from = "powershell@alcan.com"
 
 
-Send-MailMessage -Body $MailBody -Encoding UTF8 -From $from -To $to -Subject $subject-SmtpServer $server -Port $port -BodyAsHtml
+Send-MailMessage -Body $MailBody -Encoding UTF8 -From $from -To $to -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
 ```
+
+## Send Mail to member of an Active Directory | Security Group
+```Powershell
+# Mail address of the user of the Orgasnization Unit
+$to = (Get-ADGroupmember -Identity $goupe | get-aduser -Properties *).EmailAddress
+
+$server = "relais.alcan.com"
+$port = "25"
+$subject = "Mail Active Directory"
+$MailBody = "Ceci est le corp du message"
+$from = "powershell@alcan.com"
+
+
+Send-MailMessage -Body $MailBodye -Encoding UTF8 -From $from -To $to -Subject $subject-SmtpServer $server -Port $port -BodyAsHtml
+``` 
