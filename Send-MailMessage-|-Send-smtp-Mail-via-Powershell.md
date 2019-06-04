@@ -122,5 +122,5 @@ $MailBody = "Mail to the security group"
 $from = "powershell@alcan.com"
 
 
-Send-MailMessage -Body $MailBodye -Encoding UTF8 -From $from -To $to -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
+Send-MailMessage -Body $MailBody -Encoding UTF8 -From $from -To $to -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
 ``` 
