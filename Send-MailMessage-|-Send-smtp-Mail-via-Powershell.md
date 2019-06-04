@@ -49,7 +49,7 @@ table, th, td {
 </style>
 </head>
 <body>
-<p align="center"> Rapport des évènements</p>
+<p align="center"> Events Reports</p>
 <table>
   <tr>
     <th>Server</th>
