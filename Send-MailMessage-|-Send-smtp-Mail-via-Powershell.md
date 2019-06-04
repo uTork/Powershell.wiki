@@ -1,4 +1,4 @@
-Prerequesites: SMTP Server
+Prerequesites: SMTP Server | Powershell ISE/Powershell
 
 
 ## Send simple email
