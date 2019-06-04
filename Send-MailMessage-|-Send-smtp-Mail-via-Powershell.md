@@ -88,7 +88,7 @@ $subject = "Event Report " + $event_id + " " + $date_send
 $MailBody = $body
 
 
-#Envoie du Courriel
+#send mail
 Send-MailMessage -Body $MailBody -Encoding UTF8 -From $sender -To $recipient -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
 ```
 
@@ -100,9 +100,9 @@ $to = (get-aduser -Filter * -SearchBase "OU=employer,OU=alcan,DC=alcan,DC=com" -
 $server = "relais.alcan.com"
 $port = "25"
 $subject = "Mail Active Directory"
-$MailBody = "Ceci est le corp du message"
+$MailBody = "Mail to OU member"
 $from = "powershell@alcan.com"
 
 
-Send-MailMessage -Body $MailBodye -Encoding UTF8 -From $from -To $to -Subject $subject-SmtpServer $server -Port $port -BodyAsHtml
+Send-MailMessage -Body $MailBody -Encoding UTF8 -From $from -To $to -Subject $subject-SmtpServer $server -Port $port -BodyAsHtml
 ```
