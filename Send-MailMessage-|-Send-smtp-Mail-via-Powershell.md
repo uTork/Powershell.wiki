@@ -24,3 +24,70 @@ $Attachments "c:\download\game.zip"
 
 Send-MailMessage -Body $MailBody -Encoding UTF8 -From $expediteur -To $destinataire -Subject $subject -SmtpServer $server -Port $port -Attachments $Attachments -BodyAsHtml
 ```
+
+## Send mail with HTML Body created custom.
+```Powershell
+# Server list to analyze
+$server_list = get-content -Path C:\power\server.txt
+
+#Event Log name
+$nom_journaux = "application"
+
+#Event ID
+$event_id = "16384"
+
+#HMTL Table Header
+$body = '
+<head>
+<style>
+table, th, td {
+  border: 1px solid black;
+}
+</style>
+</head>
+<body>
+<p align="center"> Rapport des évènements</p>
+<table>
+  <tr>
+    <th>Server</th>
+    <th>Date</th> 
+    <th>Message</th>
+  </tr>
+  '
+  
+foreach($srv in $server_list){
+
+    #Event List
+    $event_list = Get-WinEvent -ComputerName $srv -LogName $nom_journaux | ? {$_.id -eq $event_id}
+
+    foreach($event in $event_list){
+
+    #Variable creation
+    $id = $event.id
+    $date = $event.TimeCreated
+    $message = $event.Message
+
+    # Table Cell creation
+    $body += "<tr><th>" + $srv +"</th><th>" + $date + "</th><th>" + $message + "</th></tr>"
+
+    }
+}
+
+#Close HTML Table
+$body += '</table></boby>'
+
+
+$date_send = get-date
+
+
+$server = "relais.alcan.com"
+$port = "25"
+$recipient = "sebastien.maltais@alcan.com","administrator@alcan.com","bob_larouche@alcan.com"
+$sender = "client@alcan.com"
+$subject = "Event Report " + $event_id + " " + $date_send 
+$MailBody = $body
+
+
+#Envoie du Courriel
+Send-MailMessage -Body $MailBody -Encoding UTF8 -From $sender -To $recipient -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
+```
