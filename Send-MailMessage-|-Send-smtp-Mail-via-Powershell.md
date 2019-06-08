@@ -112,8 +112,11 @@ Send-MailMessage -Body $MailBody -Encoding UTF8 -From $from -To $to -Subject $su
 
 ## Send Mail to member of an Active Directory | Security Group
 ```Powershell
+# Ad group name
+$group = "Primary Teacher"
+
 # Mail address of the user of the Orgasnization Unit
-$to = (Get-ADGroupmember -Identity $goupe | get-aduser -Properties *).EmailAddress
+$to = (Get-ADGroupmember -Identity $group | get-aduser -Properties *).EmailAddress
 
 $server = "relais.alcan.com"
 $port = "25"
