@@ -4,3 +4,21 @@
 ```Powershell
 install-module -name importexcel
 ```
+#### Convert an array of object to an Excel Sheet
+```Powershell
+
+# List of Folders on the c: drive
+$folder_list = Get-childitem -Path "c:\" -Force
+
+# Excel Sheet
+$ExcelSheet = "c:\folders\excelsheet.xlsx"
+
+#Worksheet name in the excel workbook
+$WorkSheet = "Folder List"
+
+#Worksheet name in the excel workbook
+$TableName = "Folderlisttable"
+
+# Export the object to the excel sheet and transform the data to table.
+$folder_list | Export-Excel -Path $ExcelSheet -WorksheetName $WorkSheet -TableName $TableName -TableStyle Medium6
+```
