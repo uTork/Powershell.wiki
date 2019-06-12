@@ -74,6 +74,6 @@ $worksheetname = "Process"
 $tablestyle = "Medium9"
 $tablename = "process"
  
-### Verse l'array dans le pipe vers import excel
+### Transform the array to excel
 $array | Export-Excel -Path $excelfile -WorksheetName $worksheetname -FreezeTopRow -AutoSize -TableStyle $tablestyle -TableName $tablename
 ```
