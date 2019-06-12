@@ -10,7 +10,7 @@ install-module -name importexcel
 # List of Folders on the c: drive
 $folder_list = Get-childitem -Path "c:\" -Force
 
-# Excel Sheet
+# Excel file
 $ExcelSheet = "c:\folders\excelsheet.xlsx"
 
 #Worksheet name in the excel workbook
