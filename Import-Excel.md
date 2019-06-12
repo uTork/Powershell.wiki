@@ -13,10 +13,10 @@ $folder_list = Get-childitem -Path "c:\" -Force
 # Excel file
 $ExcelSheet = "c:\folders\excelsheet.xlsx"
 
-#Worksheet name in the excel workbook
+# Worksheet name in the excel workbook
 $WorkSheet = "Folder List"
 
-#Worksheet name in the excel workbook
+# Worksheet name in the excel workbook
 $TableName = "Folderlisttable"
 
 # Export the object to the excel sheet and transform the data to table.
