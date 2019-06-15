@@ -7,7 +7,7 @@ Prérequis | PowerShell 5.1 & Internet Windows
 Get-RadioCanada -Information 'En Continue' | FL
 ```
 
-## Pour récupérer les nouvelles object
+## Pour récupérer les nouvelles en object
 ```Powershell
 Get-RadioCanada -Information 'En Continue'
 ```
