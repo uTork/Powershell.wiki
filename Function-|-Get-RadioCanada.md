@@ -181,10 +181,11 @@ $Autres_Dossiers = "https://ici.radio-canada.ca/rss/6735"
 $Autres_Espacesautochtones = "https://ici.radio-canada.ca/rss/116435"
 $Autres_RCINET = "http://www.rcinet.ca/fr/feed/rss/"
 
-if($Autres -eq "Archives"){$Autres_Archives}
-if($Autres -eq "Dossiers"){$Autres_Dossiers}
-if($Autres -eq "Espaces Autochtones"){$Autres_Espacesautochtones}
-if($Autres -eq "RCI"){$Autres_RCINET}
+# Selection Autres
+if($Autres -eq "Archives"){$RSS = $Autres_Archives}
+if($Autres -eq "Dossiers"){$RSS = $Autres_Dossiers}
+if($Autres -eq "Espaces Autochtones"){$RSS = $Autres_Espacesautochtones}
+if($Autres -eq "RCI"){$RSS = $Autres_RCINET}
 
 
 # Interoge le Serveur de Radio-Canada
