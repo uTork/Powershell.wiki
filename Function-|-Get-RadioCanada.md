@@ -20,7 +20,7 @@ $nouvelle +=  Get-RadioCanada -Thematiques "Science"
 ```
 
 ### Le script de la fonction. 
-Il suffit de la copier`dans PowerShell ISE et de lire les nouvelles.
+Il suffit de le copier`dans PowerShell ISE et de lire les nouvelles.
 ```Powerhsell
 Function Get-RadioCanada {
 
