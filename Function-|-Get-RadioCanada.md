@@ -1,6 +1,6 @@
 Description | La fonction a été créée pour afficher les nouvelles dans des objets powershell. Elles peuvent être récupérées par Universal Dashboard par exemple pour afficher les nouvelles sur un Dashboard sur des téléviseurs par exemple.
 
-Prérequis | PowerShell 5.1 & Internet Windows 
+**Prérequis | PowerShell 5.1 & Internet**
 
 ### Lire les nouvelles
 ```PowerShell
