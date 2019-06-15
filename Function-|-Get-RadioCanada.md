@@ -159,21 +159,21 @@ if($Regions -eq "Bas-Saint-Laurent"){$RSS = $Region_BasStLaurent}
 if($Regions -eq "Colombie-Britannique"){$RSS = $Region_ClombieBritanique}
 if($Regions -eq "Cote-Nord"){$RSS = $Region_GrandNord}
 if($Regions -eq "Estrie"){$RSS = $Region_Estrie}
-if($Regions -eq "Gaspesie iles de la Madeleine"){$Region_GaspésieÎlesdelaMadeleine}
-if($Regions -eq "Grand Montreal"){$Region_GrandMontreal}
-if($Regions -eq "Grand Nord"){$Region_GrandNord}
-if($Regions -eq "ile-du-Prince-Edouard"){$Region_IlesPrinceEdouard}
-if($Regions -eq "Manitoba"){$Region_Manitoba}
-if($Regions -eq "Mauricie-Centre-du-Quebec"){$Region_MauricieCentreQuebec}
-if($Regions -eq "Nord de l’Ontario"){$Region_NordOntario}
-if($Regions -eq "Nouveau-Brunswick"){$Region_NouveauBrunswich}
-if($Regions -eq "Nouvelle-Écosse"){$Region_NouvelleEcosse}
-if($Regions -eq "Ottawa-Gatineau"){$Region_OttawaGatineau}
-if($Regions -eq "Quebec"){$Region_Quebec}
-if($Regions -eq "Saskatchewan"){$Region_Saskatchewan}
-if($Regions -eq "Terre-Neuve-et-Labrador"){$Region_TerreNeuveetLabrador}
-if($Regions -eq "Toronto"){$Region_Toronto}
-if($Regions -eq "Windsor"){$Region_Windsor}
+if($Regions -eq "Gaspesie iles de la Madeleine"){$RSS = $Region_GaspésieÎlesdelaMadeleine}
+if($Regions -eq "Grand Montreal"){$RSS = $Region_GrandMontreal}
+if($Regions -eq "Grand Nord"){$RSS = $Region_GrandNord}
+if($Regions -eq "ile-du-Prince-Edouard"){$RSS = $Region_IlesPrinceEdouard}
+if($Regions -eq "Manitoba"){$RSS = $Region_Manitoba}
+if($Regions -eq "Mauricie-Centre-du-Quebec"){$RSS = $Region_MauricieCentreQuebec}
+if($Regions -eq "Nord de l’Ontario"){$RSS = $Region_NordOntario}
+if($Regions -eq "Nouveau-Brunswick"){$RSS = $Region_NouveauBrunswich}
+if($Regions -eq "Nouvelle-Écosse"){$RSS = $Region_NouvelleEcosse}
+if($Regions -eq "Ottawa-Gatineau"){$RSS = $Region_OttawaGatineau}
+if($Regions -eq "Quebec"){$RSS = $Region_Quebec}
+if($Regions -eq "Saskatchewan"){$RSS = $Region_Saskatchewan}
+if($Regions -eq "Terre-Neuve-et-Labrador"){$RSS = $Region_TerreNeuveetLabrador}
+if($Regions -eq "Toronto"){$RSS = $Region_Toronto}
+if($Regions -eq "Windsor"){$RSS = $Region_Windsor}
 
 # Autres
 $Autres_Archives = "https://ici.radio-canada.ca/rss/1000548"
