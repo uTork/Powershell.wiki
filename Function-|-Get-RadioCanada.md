@@ -2,24 +2,24 @@ Description | La fonction a été créée pour afficher les nouvelles dans des o
 
 Prérequis | PowerShell 5.1 & Internet Windows 
 
-## Lire les nouvelles
+### Lire les nouvelles
 ```PowerShell
 Get-RadioCanada -Information 'En Continue' | FL
 ```
 
-## Pour récupérer les nouvelles en object
+### Pour récupérer les nouvelles en object
 ```Powershell
 Get-RadioCanada -Information 'En Continue'
 ```
 
-## Pour concaténer plusieurs nouvelles de sources différentes ensembles
+### Pour concaténer plusieurs nouvelles de sources différentes ensembles
 ```Powershell
 $Nouvelle = Get-RadioCanada -Information 'En Continue'
 $nouvelle +=  Get-RadioCanada -Thematiques "Economie"
 $nouvelle +=  Get-RadioCanada -Thematiques "Science"
 ```
 
-## Le script de la fonction. 
+### Le script de la fonction. 
 Il suffit de la copié`dans PowerShell ISE et de lire les nouvelles.
 ```Powerhsell
 Function Get-RadioCanada {
