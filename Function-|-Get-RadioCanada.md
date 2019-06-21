@@ -1,4 +1,4 @@
-Description | La fonction a été créée pour afficher les nouvelles dans des objets powershell. Elles peuvent être récupérées par Universal Dashboard par exemple pour afficher les nouvelles sur un Dashboard sur des téléviseurs par exemple.
+Description | La fonction a été créée pour intégrer les nouvelles dans des objets powershell èa partir des flux RSS du site de Radio-Canada. C'est pratique. On peut transformer les nouvelles en feuilles excel ou encore les utiliser dans un dashboard comme Universal Dashboard. 
 
 **Prérequis | PowerShell 5.1 & Internet**
 
@@ -12,7 +12,7 @@ Get-RadioCanada -Information 'En Continue' | FL
 Get-RadioCanada -Information 'En Continue'
 ```
 
-### Pour concaténer plusieurs nouvelles de sources différentes ensembles
+### Pour concaténer plusieurs nouvelles de sources différentes ensemble
 ```Powershell
 $Nouvelle = Get-RadioCanada -Information 'En Continue'
 $nouvelle +=  Get-RadioCanada -Thematiques "Economie"
