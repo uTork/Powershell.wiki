@@ -1,10 +1,15 @@
-Description | La fonction a été créée pour intégrer les nouvelles dans des objets powershell à partir des flux RSS du site de Radio-Canada. C'est pratique. On peut transformer les nouvelles en feuilles excel ou encore les utiliser dans un dashboard comme Universal Dashboard. 
+Description | La fonction a été créée pour intégrer les nouvelles dans des objets PowerShell à partir des flux RSS du site de Radio-Canada. C'est pratique. On peut transformer les nouvelles en feuilles excel ou encore les utiliser dans un dashboard comme Universal Dashboard. 
 
 **Prérequis | PowerShell 5.1 & Internet**
 
-### Lire les nouvelles
+### Lire les nouvelles en texte seulement
 ```PowerShell
 Get-RadioCanada -Information 'En Continue' | FL
+```
+
+### Lire les nouvelles au format page HTML
+```PowerShell
+Get-RadioCanada -Information 'En Continue' -HTML
 ```
 
 ### Pour récupérer les nouvelles en object
