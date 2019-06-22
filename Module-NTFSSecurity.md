@@ -89,7 +89,7 @@ Get-NTFSAccess –Path $source | Add-NTFSAccess -path $destination
 ### Scripts examples
 
 **NTFS Disaster recovery**: This script restore the NTFS permission to default owner on the home folder of the user.
-                   I get the username from the name of the user home folder. 
+                            The script get the username from the name of the user home folder. 
 ```Powershell
 # Home folder root
 $home_folder = "\\server01\home\"
