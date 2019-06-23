@@ -18,7 +18,7 @@ $ip_list = @(
              "168.1.68.251"
              )
 
-$GeoLocation_list = $ip_list | foreach{get-ipgeolocation -IP $_ -APIKEY "487ba0148ea691ed95652c53f217f0b3"}
+$GeoLocation_list = $ip_list | foreach{get-ipgeolocation -IP $_ -APIKEY "487ba014a691ed95652c53f217f0b3"}
 
 $country_group = $GeoLocation_list | group-object -Property country_name | Select-Object Count,Name
 
