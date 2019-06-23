@@ -3,7 +3,7 @@
 Prerequesite | PowerShell 5.1 & Internet
 
 Example : 
-````
+```Powershell
 $ip_list = @(
              "5.153.63.162"
              "159.8.223.72"
