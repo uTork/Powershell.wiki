@@ -8,13 +8,13 @@
 ## EN
 | Name | Description |
 | ----------------- | ------------------ |
-|[Module | ImportExcel](https://github.com/uTork/Powershell/wiki/Import-Excel) | Microsoft Excel tools |
+|[Module: ImportExcel](https://github.com/uTork/Powershell/wiki/Import-Excel) | Microsoft Excel tools |
 
-[Module | NTFSSecurity](https://github.com/uTork/Powershell/wiki/Module-NTFSSecurity)
+|[Module: NTFSSecurity](https://github.com/uTork/Powershell/wiki/Module-NTFSSecurity)| Manage NTFS file system |
 
-[Module | WinSCP](https://github.com/uTork/Powershell/wiki/Module-WINSCP)
+|[Module: WinSCP](https://github.com/uTork/Powershell/wiki/Module-WINSCP)| All WinSCP funtion in pure powershell |
 
-[Module | PSWATCH](https://github.com/uTork/Powershell/wiki/Module-%7C-PSWATCH)
+|[Module: PSWATCH](https://github.com/uTork/Powershell/wiki/Module-%7C-PSWATCH)| Audit operation on file or folder |
 
 [Function | Send-MailMessage](https://github.com/uTork/Powershell/wiki/Send-MailMessage-%7C-Send-smtp-Mail-via-Powershell)
 
