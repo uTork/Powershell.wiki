@@ -1,5 +1,3 @@
-## This function in directly linked to the IPSTACK API Server.
-
 Prerequesite | PowerShell 5.1 & Internet
 
 Example : 
