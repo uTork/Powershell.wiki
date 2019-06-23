@@ -2,7 +2,7 @@
 | Nom | Description |
 | ----------------- | ------------------ |
 | [Wiki d'utilisation de Powershell](https://github.com/uTork/Powershell/wiki/WIKI-d'utilisation-de-Powershell#wiki-dutilisation-de-powershell) | Guide d'utilisation de Powershell 5.1 |
-| [Function | Get-RadioCanada](https://github.com/uTork/Powershell/wiki/Function-%7C-Get-RadioCanada#lire-les-nouvelles-en-texte-seulement) | Affiche les nouvelles de Radio-Canada en objet ou en HTML.
+| [Function: Get-RadioCanada](https://github.com/uTork/Powershell/wiki/Function-%7C-Get-RadioCanada#lire-les-nouvelles-en-texte-seulement) | Affiche les nouvelles de Radio-Canada en objet ou en HTML.
 
 ## EN
 | Name | Description |
