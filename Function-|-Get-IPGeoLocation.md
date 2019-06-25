@@ -2,7 +2,7 @@ Prerequesite | PowerShell 5.1 & Internet
 
 Example : 
 
-Group IP Address by Country
+### Group IP Address by Country
 ```Powershell
 $ip_list = @(
              "5.153.63.162"
@@ -28,8 +28,8 @@ write-output $message
 write-output $country_group
 
 ```
-
-The code of the Get-IpGeoLocation | Copy them to powershell ISE and run it
+</br>
+### The code of the Get-IpGeoLocation | Copy them to powershell ISE and run it
 ```Powershell
 function Get-ipGeoLocation{
 <#
