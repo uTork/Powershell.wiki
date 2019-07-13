@@ -14,4 +14,4 @@
 |[Function: Send-MailMessage](https://github.com/uTork/Powershell/wiki/Send-MailMessage-%7C-Send-smtp-Mail-via-Powershell) | SMTP Mail operation |
 | [Windows Core  Configuration](https://github.com/uTork/Powershell/wiki/Windows-Core--Configuration-with-powershell) | Windows Core installation |
 | [Function: Get-ipGeoLocation](https://github.com/uTork/Powershell/wiki/Function-%7C-Get-IPGeoLocation) | Ip address location information |
-| [Function: Get-CBCNews](https://github.com/uTork/Powershell/wiki/Function:-Get-CBCNews) | Read CBC News |
+| [Function: Get-CBCNews](https://github.com/uTork/Powershell/wiki/Function-%7C-Get-CBCNews) | Read CBC News |
