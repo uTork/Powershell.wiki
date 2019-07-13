@@ -47,8 +47,13 @@ Param(
          [ValidateSet('Sports','MLB','NBA','Curling','CFL','NFL','NHL','Soccer','Figure_Skating')][string]$SPORTS_NEWS,
          [ValidateSet("British_Columbia","Kamloops","Calgary",'Edmonton','Saskatchewan','Saskatoon','Manitoba','Thunder_Bay',"Sudbury",'Windsor',"London","Kitchener_Waterloo","Toronto","Hamilton","Montreal","New_Brunswick",'Prince_Edward_Island','Nova_Scotia','Newfoundland_and_Labrador',"North")][string]$REGIONAL_NEWS,
          [ValidateSet('In_Depth_Reports')][string]$THE_NATIONAL,
-         [switch]$HTML
+         [switch]$HTML,
+         [switch]$isPowershell
       )
+
+# Show news objects
+$wiki = "https://github.com/uTork/Powershell/wiki/Function:-Get-CBCNews"          
+if($ispowershell -eq $true){Start-Process $wiki;break}
 
 
 
