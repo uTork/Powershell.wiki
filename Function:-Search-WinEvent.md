@@ -2,6 +2,8 @@
 
 Prerequesite | Powershell 5.1 and SMTP server (optionnal)
 
+***
+
 Search ALL Critical event on a local computer
 ```Powershell
 Search-WinEvent -ALL -EventLevel Critical
