@@ -4,11 +4,12 @@ Prerequesite | Powershell 5.1 and SMTP server (optionnal)
 
 ***
 
-Search ALL Critical event on a local computer
+**Search ALL Critical event on a local computer**
 ```Powershell
 Search-WinEvent -ALL -EventLevel Critical
 ```
-Search ALL Error event on a local computer and create an HTML Report
+***
+**Search ALL Error event on a local computer and create an HTML Report**
 ```Powershell
 Search-WinEvent -ALL -EventLevel error -html
 ```
