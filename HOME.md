@@ -12,6 +12,7 @@
 | [Module: WinSCP](https://github.com/uTork/Powershell/wiki/Module-WINSCP)| All WinSCP funtion in pure powershell |
 | [Module: PSWATCH](https://github.com/uTork/Powershell/wiki/Module-%7C-PSWATCH)| Audit operation on file or folder |
 |[Function: Send-MailMessage](https://github.com/uTork/Powershell/wiki/Send-MailMessage-%7C-Send-smtp-Mail-via-Powershell) | SMTP Mail operation |
+|[Function: Search-WinEvent](https://github.com/uTork/Powershell/wiki/Function:-Search-WinEvent) | Search windows event on local or remote server |
 | [Windows Core  Configuration](https://github.com/uTork/Powershell/wiki/Windows-Core--Configuration-with-powershell) | Windows Core installation |
 | [Function: Get-ipGeoLocation](https://github.com/uTork/Powershell/wiki/Function-%7C-Get-IPGeoLocation) | Ip address location information |
 | [Function: Get-CBCNews](https://github.com/uTork/Powershell/wiki/Function-%7C-Get-CBCNews) | Read CBC News |
