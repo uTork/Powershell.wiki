@@ -13,4 +13,4 @@ Search-WinEvent -ALL -EventLevel Critical
 ```Powershell
 Search-WinEvent -ALL -EventLevel error -html
 ```
-
+***
