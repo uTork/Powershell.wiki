@@ -97,7 +97,7 @@ $home_folder = "\\server01\home\"
 # Create a list of user home folder
 $users_home_list = Get-ChildItem -path $home_folder 
 
-# Set the ownership
+# loop!
 foreach($user_home in $users_home_list){
     
     # Extract the username from the folder name
