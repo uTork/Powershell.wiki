@@ -110,7 +110,7 @@ $from = "powershell@alcan.com"
 Send-MailMessage -Body $MailBody -Encoding UTF8 -From $from -To $to -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
 ```
 
-## Send Mail to member of an Active Directory | Security Group
+## Send Mail to member of an AD Security Group
 ```Powershell
 # Ad group name
 $group = "Primary Teacher"
