@@ -21,7 +21,7 @@ $port = "25"
 $recipient = "sebastien.maltais@alcan.com"
 $sender = "client@alcan.com"
 $subject = "TEST"
-$MailBody = "You Receive mmy mail"
+$MailBody = "You Receive powershell mail"
 $Attachments "c:\download\game.zip"
 
 
@@ -95,7 +95,7 @@ $MailBody = $body
 Send-MailMessage -Body $MailBody -Encoding UTF8 -From $sender -To $recipient -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
 ```
 
-## Send Mail to member of Active Directory | Organization Unit
+## Send Mail to users of AD Organization Unit
 ```Powershell
 # Mail address of the user of the Orgasnization Unit
 $to = (get-aduser -Filter * -SearchBase "OU=employer,OU=alcan,DC=alcan,DC=com" -Properties *).EmailAddress
