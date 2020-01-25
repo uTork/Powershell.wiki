@@ -8,7 +8,7 @@ $port = "25"
 $recipient = "sebastien.maltais@alcan.com"
 $sender = "client@alcan.com"
 $subject = "TEST"
-$MailBody = "You Receive mmy mail"
+$MailBody = "You Receive mail"
 
 
 Send-MailMessage -Body $MailBody -Encoding UTF8 -From $sender -To $recipient -Subject $subject -SmtpServer $server -Port $port -BodyAsHtml
