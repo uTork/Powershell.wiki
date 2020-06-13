@@ -30,7 +30,9 @@ $TableName = "Folderlisttable"
 $folder_list | Export-Excel -Path $ExcelSheet -WorksheetName $WorkSheet -TableName $TableName -TableStyle Medium6
 ```
 
-#### Convert an array of object to an Excel Sheet (complex)
+#### Exemple 2
+Convert an array of object to an Excel Sheet
+Convertir un tableau d'objets en feuille Excel
 ```Powershell
 ### Creation de l'array
 $array = @()
