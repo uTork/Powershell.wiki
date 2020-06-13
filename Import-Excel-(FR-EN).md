@@ -31,7 +31,7 @@ $folder_list | Export-Excel -Path $ExcelSheet -WorksheetName $WorkSheet -TableNa
 ```
 
 #### Exemple 2
-Convert an array of object to an Excel Sheet
+Convert an array of object to an Excel Sheet                                      
 Convertir un tableau d'objets en feuille Excel
 ```Powershell
 ### Creation de l'array
