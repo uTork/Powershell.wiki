@@ -10,16 +10,16 @@ install-module -name importexcel
 #### Contruire une feuille Excel qui contient tout les dossier du disque C:\ de l'ordinateur. | Create an excel sheet containing the folder of the C:\ of the computer.
 ```Powershell
 
-# Liste des dossier du disque C:\ | List of Folders on the c: drive
+# Liste des dossier du disque C:\ | List of Folders on the C:\ drive
 $folder_list = Get-childitem -Path "c:\" -Force
 
-# Excel file
+# Fichier Excel | Excel file
 $ExcelSheet = "c:\folders\excelsheet.xlsx"
 
-# Worksheet name in the excel workbook
+# Nom de la feuille dans le fichier | Worksheet name in the excel workbook
 $WorkSheet = "Folder List"
 
-# Worksheet name in the excel workbook
+# Nom du tableau dans la feuille excel | Tablename in the excel sheet
 $TableName = "Folderlisttable"
 
 # Export the object to the excel sheet and transform the data to table.
