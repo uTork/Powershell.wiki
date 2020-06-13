@@ -10,7 +10,8 @@ install-module -name importexcel
 * Vous devez exécuter powershell ISE en tant que administrateur | You must be running ISE powershell as administrator
 
 #### Exemple 1
-Contruire une feuille Excel qui contient tout les dossier du disque C:\ de l'ordinateur. | Create an excel sheet containing the folder of the C:\ of the computer.
+Contruire une feuille Excel qui contient tout les dossier du disque C:\ de l'ordinateur. 
+Create an excel sheet containing the folder of the C:\ of the computer.
 ```Powershell
 
 # Liste des dossier du disque C:\ | List of Folders on the C:\ drive
