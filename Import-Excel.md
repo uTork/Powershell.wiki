@@ -1,5 +1,7 @@
-**Description:** ImportExcel is a module to manage and create Microsoft Excel files. ImportExcel is often used to transform an array of object to an Excel Sheet or import excel data in to a script to replace import-csv command.
-
+**Description:** 
+####EN
+ImportExcel is a module to manage and create Microsoft Excel files. ImportExcel is often used to transform an array of object to an Excel Sheet or import excel data in to a script to replace import-csv command.
+####FR
 ImportExcel est un module pour gérer et créer des fichiers Microsoft Excel. ImportExcel est souvent utilisé pour transformer un tableau d'objets en une feuille Excel ou importer des données Excel dans un script pour remplacer la commande import-csv.
 
 #### Install the module
