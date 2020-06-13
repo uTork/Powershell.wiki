@@ -24,7 +24,7 @@ $WorkSheet = "Folder List"
 # Nom du tableau dans la feuille excel | Tablename in the excel sheet
 $TableName = "Folderlisttable"
 
-# Transforme l'array en tableau excel | Transform the array in excel sheet
+# Transforme l'array en feuille excel | Transform the array in excel sheet
 $folder_list | Export-Excel -Path $ExcelSheet -WorksheetName $WorkSheet -TableName $TableName -TableStyle Medium6
 ```
 
