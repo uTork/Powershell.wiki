@@ -7,12 +7,13 @@ ImportExcel est un module pour gérer et créer des fichiers Microsoft Excel. Im
 ```Powershell
 install-module -name importexcel
 ```
+*
 #### Contruire une feuille Excel qui contient tout les dossier du disque C:\ de l'ordinateur. | Create an excel sheet containing the folder of the C:\ of the computer.
 ```Powershell
 
 # Liste des dossier du disque C:\ | List of Folders on the C:\ drive
 $folder_list = Get-childitem -Path "c:\" -Force
-
+* Vous devez exécuter powershell ISE en tant que administrateur | You have to execute powershell ISE as administrator
 # Fichier Excel | Excel file
 $ExcelSheet = "c:\folders\excelsheet.xlsx"
 
