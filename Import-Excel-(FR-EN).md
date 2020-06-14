@@ -45,7 +45,7 @@ while($temp -lt "20"){
  ### Pause 
  Start-Sleep -Seconds 1
 
- ### Load Process
+ ### Charge les process de Windows dans une variable | Load Windows Process in a variable.
  $process_list = get-process
 
    
@@ -56,8 +56,6 @@ while($temp -lt "20"){
             $cpu = $process.TotalProcessorTime
             $mem = [math]::Round($process.VirtualMemorySize/1mb,2)
 
-
-        
             ### PSOBject creation 
             $obj = New-Object PSObject
             
@@ -71,12 +69,12 @@ while($temp -lt "20"){
         }
 }
 
-### Excel file
+### Fichier Excel | Excel file
 $excelfile  = "c:\power\excel_process.xlsx"
 
 
 # excel sheet information
-$worksheetname = "Process"
+$worksheetname = "Process" #
 $tablestyle = "Medium9"
 $tablename = "process"
  
