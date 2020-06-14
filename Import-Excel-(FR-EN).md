@@ -73,11 +73,11 @@ while($temp -lt "20"){
 $excelfile  = "c:\power\excel_process.xlsx"
 
 
-# excel sheet information
+# information de la feuille execel | excel sheet information
 $worksheetname = "Process" #
 $tablestyle = "Medium9"
 $tablename = "process"
  
-### Transform the array to excel
+### Transforme l'array en tableau Excel | Transform the array to excel
 $array | Export-Excel -Path $excelfile -WorksheetName $worksheetname -FreezeTopRow -AutoSize -TableStyle $tablestyle -TableName $tablename
 ```
