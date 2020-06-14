@@ -74,7 +74,7 @@ $excelfile  = "c:\power\excel_process.xlsx"
 
 
 # information de la feuille excel | excel sheet information
-$worksheetname = "Process" #
+$worksheetname = "Process"
 $tablestyle = "Medium9"
 $tablename = "process"
  
