@@ -5,7 +5,7 @@ ImportExcel est un module pour gérer et créer des fichiers Microsoft Excel. Im
 ImportExcel is a module to manage and create Microsoft Excel files. ImportExcel is often used to transform an array of object to an Excel Sheet or import excel data in to a script to replace import-csv command.
 
 
-#### Installation à partir de powershell Gallery | Install from powershell gallery.
+#### Installation à partir de powershell Gallery | Install from powershell gallery
 Vous devez exécuter powershell ISE en tant que administrateur | You must be running ISE powershell as administrator
 ```Powershell
 install-module -name importexcel
