@@ -73,7 +73,7 @@ while($temp -lt "20"){
 $excelfile  = "c:\power\excel_process.xlsx"
 
 
-# information de la feuille execel | excel sheet information
+# information de la feuille excel | excel sheet information
 $worksheetname = "Process" #
 $tablestyle = "Medium9"
 $tablename = "process"
