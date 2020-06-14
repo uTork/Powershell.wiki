@@ -34,7 +34,7 @@ $folder_list | Export-Excel -Path $ExcelSheet -WorksheetName $WorkSheet -TableNa
 Cette exemple fait un tableau avec les process de Microsoft Windows                                    
 This example do a excel with the process of Microsoft Windows.
 ```Powershell
-### Empty Array | Array vie
+### Empty Array | Array vide
 $array = @()
 
 while($temp -lt "20"){
