@@ -29,6 +29,7 @@
 |[Get-Member][get_member]|Information on object methods and properties (most important to remember)|
 |[Get-Psdrive][get_psdrive]|Informations on “disk drive C: D: ....Z:\” in PowerShell|
 |[Get-Module][get_module]| Show loaded module|
+|[Get-installedModule][get_module]| Show installed module|
   
 <br/>  
 
