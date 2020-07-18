@@ -44,9 +44,9 @@
 | [Move][Déplacement_dossier] |[Move][Déplacement_fichier]|
 <br/> 
 
-### Le boucles Foreach Object (foreach loop)
+### Loop Foreach Object (foreach loop)
 
-|[Exemple 1][Exemple 1 lien] | [Exemple 2][Exemple 2 lien] | [Exemple 3][Exemple 1 lien] |
+|[Example 1][Exemple 1 lien] | [Example 2][Exemple 2 lien] | [Example 3][Exemple 1 lien] |
 | ------- | ------- | ------- |
 <br/>
   
