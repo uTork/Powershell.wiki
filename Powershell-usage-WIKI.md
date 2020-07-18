@@ -7,16 +7,16 @@
 - [Execution policy (to be configured before starting to work in powershell)](<https://github.com/uTork/PowerShell/wiki/Politique-d%E2%80%99ex%C3%A9cution-de-Powershell>)
 <br/>
 
-| Le Wiki |
+| The Wiki |
 | ---------------------------------------- |
-|[Les  commandes de Découverte][Découverte]|
-|[Opération sur les fichiers et dossiers][operation]|
-|[Le boucles Foreach Object][foreach]|
-|[Le registre Windows][registre]|
-|[Gestion des disques et partitions][disques]|
-|[Gestion des partages][partages]|
-|[Gestion des utilisateurs et groupes locaux à distance et localement][utilisateurs]|
-|[Envoie de Courriel électronique via SMTP][courriel]|
+|[Discovery commands][Découverte]|
+|[Operation on files and folders][operation]|
+|[The Loop Foreach Object][foreach]|
+|[Windows Registry][registre]|
+|[Disk and partition management][disques]|
+|[Sharing management][partages]|
+|[Management of local users and groups remotely and locally][utilisateurs]|
+|[SEnd Mail Message via SMTP][courriel]|
 <br/>
 <br/>
 
