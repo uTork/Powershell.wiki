@@ -16,7 +16,7 @@
 |[Disk and partition management][disques]|
 |[Sharing management][partages]|
 |[Management of local users and groups remotely and locally][utilisateurs]|
-|[SEnd Mail Message via SMTP][courriel]|
+|[Send Mail Message via SMTP][courriel]|
 <br/>
 <br/>
 
