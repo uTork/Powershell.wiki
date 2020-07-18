@@ -24,11 +24,11 @@
 
 | Commande | Description |
 | -------- | ----------- |
-|[Get-Command][get_command]|Informations de base sur les commandes|
-|[Get-Help][get_help]|Aide sur les commandes (utiliser avec -full pour l'aide complet ou -example pour les exemples)|
-|[Get-Member][get_member]|Informations sur les méthodes et propriétés des objets (la plus importantes à ce rappeler)|
-|[Get-Psdrive][get_psdrive]|Informations sur les “lecteurs C: D: ....Z:\” en PowerShell|
-|[Get-Module][get_module]| Liste les modules chargés en mémoire|
+|[Get-Command][get_command]|Basic order information|
+|[Get-Help][get_help]|Help on commands (use with -full for full help or -example for examples)|
+|[Get-Member][get_member]|Information on object methods and properties (most important to remember)|
+|[Get-Psdrive][get_psdrive]|Informations on “disk drive C: D: ....Z:\” in PowerShell|
+|[Get-Module][get_module]| Show loaded module|
   
 <br/>  
 
