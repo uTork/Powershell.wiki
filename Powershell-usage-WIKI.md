@@ -20,7 +20,7 @@
 <br/>
 <br/>
 
-### Les commandes de "Découverte" (très importantes)
+### Discovery commands (very important)
 
 | Commande | Description |
 | -------- | ----------- |
