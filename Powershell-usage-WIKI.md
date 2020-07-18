@@ -55,15 +55,15 @@
 
 |Fonctions|
 | -------------------------------------------------------- |
-|[Lister les clés de registre][Lister les clés de registre]|
-|[Renommer une clé de registre][Renommer une clé de registre]|
-|[Supprimer une clé de registre][Supprimer une clé de registre]|
-|[Lecture des valeurs des propriétés d'une clé de registre (DWORD,BINAIRE,MULTI....)][Lecture des valeurs des propriétés d'une clé de registre (DWORD,BINAIRE,MULTI....)]|
-|[Création d'une propriété][Création d'une propriété]|
-|[Renommer une propriété][Renommer une propriété]|
-|[Modification de la valeur d'une propriété][Modification de la valeur d'une propriété]|
-|[Suppression d'une propriété][Suppression d'une propriété]|
-|[Administration du registre à distance (remote registry)][Administration du registre à distance (remote registry)]|
+|[List registry keys][Lister les clés de registre]|
+|[Rename a registry key][Renommer une clé de registre]|
+|[Delete a registry key][Supprimer une clé de registre]|
+|[Reading the values of the properties of a registry key (DWORD, BINARY, MULTI, etc.)][Lecture des valeurs des propriétés d'une clé de registre (DWORD,BINAIRE,MULTI....)]|
+|[Creation of a property][Création d'une propriété]|
+|[Rename a property][Renommer une propriété]|
+|[Changing the value of a property][Modification de la valeur d'une propriété]|
+|[Deleting a property][Suppression d'une propriété]|
+|[Remote registry administration][Administration du registre à distance (remote registry)]|
   
 <br/>  
 
