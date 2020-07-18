@@ -50,7 +50,7 @@
 | ------- | ------- | ------- |
 <br/>
   
-### Le registre de Windows
+### Windows registry
 
 
 |Fonctions|
