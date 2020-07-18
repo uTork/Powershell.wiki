@@ -33,15 +33,15 @@
   
 <br/>  
 
-### Opération sur les fichiers et dossiers
+### Operation on files and folders
 
-| Dossier | Fichier |
+| Folder | File |
 | ------- | ------- |
-| [Création][Création_dossier] | [Création][Création_fichier]|
-| [Suppression][Suppression_dossier] | [Suppression][Suppression_fichier] |
-| [Recherche][Recherche_dossier] | [Recherche][Recherche_fichier] |
-| [Copie][Copie_dossier] | [Copie][Copie_fichier] |
-| [Déplacement][Déplacement_dossier] |[Déplacement][Déplacement_fichier]|
+| [Create][Création_dossier] | [Create][Création_fichier]|
+| [Delete][Suppression_dossier] | [Delete][Suppression_fichier] |
+| [Search][Recherche_dossier] | [Search][Recherche_fichier] |
+| [Copy][Copie_dossier] | [Copy][Copie_fichier] |
+| [Move][Déplacement_dossier] |[Move][Déplacement_fichier]|
 <br/> 
 
 ### Le boucles Foreach Object (foreach loop)
