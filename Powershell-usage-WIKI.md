@@ -69,7 +69,7 @@
 
 ### Gestion des disques et partitions (Windows 8, 2012 et +)
 
-|[Afficher les partitions][Afficher les partitions]|[Créer une partition][Créer une partition]|[Redimensionner les partitions][Redimensionner les partitions]|[Supprimer une partitions][Supprimer une partitions]|[Partition à distance][Partition à distance]|
+|[Show partition][Afficher les partitions]|[Create partition][Créer une partition]|[Resize partition][Redimensionner les partitions]|[Delete partition][Supprimer une partitions]|[Remote partition][Partition à distance]|
 | ------------ | ------------ | ----------- | --------- | ------------|
 
 <br/>  
