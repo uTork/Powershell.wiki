@@ -74,7 +74,7 @@
 
 <br/>  
 
-### Gestion des partages
+### Computer Share Management
 
 | Local Computer | Remote Computer |
 | ----------------- | ------------------ |
