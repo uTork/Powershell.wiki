@@ -1,7 +1,7 @@
 
 ***
 ## Powershell usage WIKI
-### Les Prérequis
+### The prerequisites
 
 - [Take Microsoft PowerShell Basic certified training](https://www.edx.org/course/windows-powershell-basics-1)
 - [Execution policy (to be configured before starting to work in powershell)](<https://github.com/uTork/PowerShell/wiki/Politique-d%E2%80%99ex%C3%A9cution-de-Powershell>)
