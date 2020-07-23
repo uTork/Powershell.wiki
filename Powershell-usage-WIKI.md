@@ -82,8 +82,8 @@
 |[Show All Local Share Name][Afficher les noms des partage local]|[Show All Remote Share Name][Afficher les noms des partage distant]|
 |[Show One Local Share Name][Afficher le nom d’un seul partage local]|[Show One Remote Share Name][Afficher le nom d’un seul partage distant]|
 |[Show Local Share Access][Afficher les accès aux partage local]|[Show Remote Share Access][Afficher les accès aux partage distant]|
-|[Créé un nouveau partage][Créé un nouveau partage local]|[Créé un nouveau partage][Créé un nouveau partage distant]|
-|[Supression d’un partage][Supression d’un partage local]|[Supression d’un partage][Supression d’un partage distant]|
+|[Create Local Share][Créé un nouveau partage local]|[Create Remote Share][Créé un nouveau partage distant]|
+|[Delete Local Share][Supression d’un partage local]|[Delete Remote Share][Supression d’un partage distant]|
 |[Ajout de permissions][Ajout de permissions local]| [Ajout de permissions][Ajout de permissions distant]|
 |[Suppression de permissions][Suppression de permissions local]|[Suppression de permissions][Suppression de permissions distant]|
 
