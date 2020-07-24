@@ -107,11 +107,11 @@
 ### Envoie de Courriel électronique via SMTP
 | Exemples |
 | -------- |
-|[Courriel simple][Courriel1]|
-|[Destinataire multiple avec pièce jointe][Courriel2]|
-|[Envoie courriel aux membres d'une unité d'organisation Active Directory][courriel4]|
-|[Envoie de courriel aux membres d’un groupe de sécurité Active Directory][courriel5]
-|[Envoie de courriel avec tableau HTML][Courriel3]|
+|[Simple Send Mail][Courriel1]|
+|[Send Mail with attachment][Courriel2]|
+|[Sends email to members of an organizational unit Active Directory][courriel4]|
+|[Send Mail Activre Directory Security Group Active Directory][courriel5]
+|[Send email with HTML table][Courriel3]|
 
 <!---Lien pour pour le menu-->
 [Découverte]: https://github.com/uTork/PowerShell/wiki/Home#les-commandes-de-d%C3%A9couverte-tr%C3%A8s-importantes
