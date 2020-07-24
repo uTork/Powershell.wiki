@@ -89,17 +89,17 @@
 
 <br/>  
 
-### Gestion des utilisateurs et groupes locaux à distance et localement (Windows 8, 2012 et +)
+### Users and groups management LOCAL and REMOTE (Windows 8, 2012 et +)
 
-| Utilisateur | Groupe |
+| User | Group |
 | ----------- | ------ |
-|[Lister les utilisateurs][Lister les utilisateurs]|[Lister les groupes][Lister les groupes]|
-|[Création d’un utilisateur][Création d’un utilisateur]|[Création d'un groupe][Création d'un groupe]|
-|[Renommer un utilisateur][Renommer un utilisateur]|[Renommer un groupe][Renommer un groupe]|
-|[Changer les propriétés d’un utilisateur][Changer les propriétés d’un utilisateur]|[Changer les propriétés d’un groupe][Changer les propriétés d’un groupe]|
-|[Activer un utilisateur][Activer un utilisateur]|[Suppression d’un groupe][Suppression d’un groupe]|
-|[Désactiver un utilisateur][Désactiver un utilisateur]|[Lister les membres d’un groupe][Lister les membres d’un groupe]|
-|[Supprimer un utilisateur][Supprimer un utilisateur]|[Ajouter un membres à un groupe][Ajouter un membres à un groupe]|
+|[List Users][Lister les utilisateurs]|[Lister les groupes][Lister les groupes]|
+|[User creation][Création d’un utilisateur]|[Création d'un groupe][Création d'un groupe]|
+|[Rename User][Renommer un utilisateur]|[Renommer un groupe][Renommer un groupe]|
+|[Change propertys of a User][Changer les propriétés d’un utilisateur]|[Changer les propriétés d’un groupe][Changer les propriétés d’un groupe]|
+|[Enable User][Activer un utilisateur]|[Suppression d’un groupe][Suppression d’un groupe]|
+|[Disable User][Désactiver un utilisateur]|[Lister les membres d’un groupe][Lister les membres d’un groupe]|
+|[Delete User][Supprimer un utilisateur]|[Ajouter un membres à un groupe][Ajouter un membres à un groupe]|
 ||[Retirer un membres à un groupe][Retirer un membres à un groupe]|
 
 <br/>  
