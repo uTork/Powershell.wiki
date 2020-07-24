@@ -104,7 +104,7 @@
 
 <br/>  
 
-### Envoie de Courriel électronique via SMTP
+### Send simple mail via SMTP
 | Exemples |
 | -------- |
 |[Simple Send Mail][Courriel1]|
