@@ -8,7 +8,7 @@
 ## EN
 | Name | Description |
 | ----------------- | ------------------ |
-| [Powershell Wiki Usage](https://github.com/uTork/Powershell/wiki/Import-Excel-(FR-EN)) | Microsoft Excel tools |
+| [Powershell Wiki Usage](https://github.com/uTork/Powershell/wiki/Powershell-usage-WIKI) | Microsoft Excel tools |
 | [Module: ImportExcel](https://github.com/uTork/Powershell/wiki/Import-Excel-(FR-EN)) | Microsoft Excel tools |
 | [Module: NTFSSecurity](https://github.com/uTork/Powershell/wiki/Module-NTFSSecurity) | Manage NTFS file system |
 | [Module: WinSCP](https://github.com/uTork/Powershell/wiki/Module-WINSCP)| All WinSCP funtion in pure powershell |
