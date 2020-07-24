@@ -93,14 +93,14 @@
 
 | User | Group |
 | ----------- | ------ |
-|[List Users][Lister les utilisateurs]|[Lister les groupes][Lister les groupes]|
-|[User creation][Création d’un utilisateur]|[Création d'un groupe][Création d'un groupe]|
-|[Rename User][Renommer un utilisateur]|[Renommer un groupe][Renommer un groupe]|
-|[Change propertys of a User][Changer les propriétés d’un utilisateur]|[Changer les propriétés d’un groupe][Changer les propriétés d’un groupe]|
-|[Enable User][Activer un utilisateur]|[Suppression d’un groupe][Suppression d’un groupe]|
-|[Disable User][Désactiver un utilisateur]|[Lister les membres d’un groupe][Lister les membres d’un groupe]|
-|[Delete User][Supprimer un utilisateur]|[Ajouter un membres à un groupe][Ajouter un membres à un groupe]|
-||[Retirer un membres à un groupe][Retirer un membres à un groupe]|
+|[List Users][Lister les utilisateurs]|[Show local Group][Lister les groupes]|
+|[User creation][Création d’un utilisateur]|[Create Group][Création d'un groupe]|
+|[Rename User][Renommer un utilisateur]|[Rename Group][Renommer un groupe]|
+|[Change propertys of a User][Changer les propriétés d’un utilisateur]|[Modify Group Propertys][Changer les propriétés d’un groupe]|
+|[Enable User][Activer un utilisateur]|[Delete Group][Suppression d’un groupe]|
+|[Disable User][Désactiver un utilisateur]|[Show Group Member][Lister les membres d’un groupe]|
+|[Delete User][Supprimer un utilisateur]|[Add user to a Local Group][Ajouter un membres à un groupe]|
+||[Remove User from Local Group][Retirer un membres à un groupe]|
 
 <br/>  
 
