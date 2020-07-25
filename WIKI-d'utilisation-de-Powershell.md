@@ -88,21 +88,6 @@
 
 <br/>  
 
-### Gestion des utilisateurs et groupes locaux à distance et localement (Windows 8, 2012 et +)
-
-| Utilisateur | Groupe |
-| ----------- | ------ |
-|[Lister les utilisateurs][Lister les utilisateurs]|[Lister les groupes][Lister les groupes]|
-|[Création d’un utilisateur][Création d’un utilisateur]|[Création d'un groupe][Création d'un groupe]|
-|[Renommer un utilisateur][Renommer un utilisateur]|[Renommer un groupe][Renommer un groupe]|
-|[Changer les propriétés d’un utilisateur][Changer les propriétés d’un utilisateur]|[Changer les propriétés d’un groupe][Changer les propriétés d’un groupe]|
-|[Activer un utilisateur][Activer un utilisateur]|[Suppression d’un groupe][Suppression d’un groupe]|
-|[Désactiver un utilisateur][Désactiver un utilisateur]|[Lister les membres d’un groupe][Lister les membres d’un groupe]|
-|[Supprimer un utilisateur][Supprimer un utilisateur]|[Ajouter un membres à un groupe][Ajouter un membres à un groupe]|
-||[Retirer un membres à un groupe][Retirer un membres à un groupe]|
-
-<br/>  
-
 ### Envoie de Courriel électronique via SMTP
 | Exemples |
 | -------- |
@@ -119,7 +104,7 @@
 [registre]: https://github.com/uTork/PowerShell/wiki/WIKI-d'utilisation-de-Powershell#le-registre-de-windows
 [disques]: https://github.com/uTork/PowerShell/wiki/WIKI-d'utilisation-de-Powershell#gestion-des-disques-et-partitions-windows-8-2012-et-
 [partages]: https://github.com/uTork/PowerShell/wiki/WIKI-d'utilisation-de-Powershell#gestion-des-partages
-[utilisateurs]: https://github.com/uTork/PowerShell/wiki/WIKI-d'utilisation-de-Powershell#gestion-des-utilisateurs-et-groupes-locaux-%C3%A0-distance-et-localement-windows-8-2012-et-
+[utilisateurs]: https://github.com/uTork/Powershell/wiki/Gestion-des-utilisateurs-et-groupes-locaux-(Windows-8,-2012-et--)
 [courriel]: https://github.com/uTork/PowerShell/wiki/WIKI-d'utilisation-de-Powershell#envoie-de-courriel-%C3%A9lectronique-via-smtp
 
 
