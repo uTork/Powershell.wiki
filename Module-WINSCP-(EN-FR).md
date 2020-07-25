@@ -1,30 +1,36 @@
+EN
+
 This module use the Winscp assembly. You dont have to install any other software. This module give all the winscp functionnality.
+
+FR
+
+Ce module utilise l'assemblage Winscp. Vous n'avez pas besoin d'installer d'autres logiciels. Ce module donne toutes les fonctionnalités winscp.
 
 Prerequisites: **Powershell 5.1**
 
-Module installation:
+Module installation / Installation du module:
 ```Powershell
 install-module -name winscp
 ```
 
-Create SFTP connexion
+Create SFTP connexion / Creation d'une connexion SFTP
 ```Powershell
-# Formated date for log filename
+# Formated date for log filename / Format de la en string pour nommer le fichier log
 $date_log = (get-date).tostring("ddMMyyyy")
 
-# Log  Folder
+# Log  Folder to create before running de script / Dossier ou le log sera créer. il doit être créer avant l'éxécution
 $log_folder = "c:\power\"
 
-# Log path with filename
+# Log path with filename / Chemin complet du fichier log
 $log = $log_folder + "log_" + $date_log + ".txt"
 
-# SFTP server address or hostname
+# SFTP server address or hostname / Nom de l'hôte distant
 $srv = "192.168.174.134"
 
 # Port TCP/IP
 $port = "22"
 
-# SFTP username and password
+# SFTP username and password | Nom d'utilisateur et mot de passe
 $username = "test"                                                                                              
 $password = ConvertTo-SecureString "password" -AsPlainText -Force                                                 
 $credential = New-Object -typename System.Management.Automation.PSCredential -argumentlist $username, $password
@@ -32,7 +38,7 @@ $credential = New-Object -typename System.Management.Automation.PSCredential -ar
 # FTP mode (passive,active)
 $ftpmode = "passive"
 
-# SSHHOSTKEYFINGERPRINT Extracted from a previous connexion with Winscp GUI
+# SSHHOSTKEYFINGERPRINT Extracted from a previous connexion with Winscp GUI / Fingerprint du serveur distant pour l'encyrption. Doit être copié à partir du gui du logiciel WINSCP de windows.
 $sshkeyfingerprint = "ssh-ed25519 256 dXJkkP6V2VVmyfy1TxYQlbQsrhXbbayq/cws8jwMz2Q="
 
 # Protocole (FTP,SFTP)
