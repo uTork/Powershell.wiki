@@ -16,8 +16,7 @@ Set-ExecutionPolicy Unrestricted
 Get-ExecutionPolicy -List
 ```
        
-#### Les informations indiquées permettent de savoir quelle est la politique d’exécution suivant une portée (i.e. scope)
-#### The information indicated makes it possible to know what the execution policy is according to a scope.
+#### Les informations indiquées permettent de savoir quelle est la politique d’exécution suivant une portée (i.e. scope) | The information indicated makes it possible to know what the execution policy is according to a scope.
 
 | Politiques | Description | 
 | ------- | -------- |
