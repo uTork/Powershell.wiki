@@ -20,11 +20,11 @@ Get-ExecutionPolicy -List
 
 | Politiques | Description | 
 | ------- | -------- |
-| Process | portée du processus Powershell |
-| CurrentUser | portée de l’utilisateur actuel |
-| LocalMachine | portée pour tous les utilisateurs de la machine |
-| UserPolicy | portée du groupe d’utilisateurs pour l’utilisateur actuel | 
-| MachinePolicy | portée du groupe d’utilisateurs pour tous les utilisateurs de la machine.|
+| Process | Powershell process |
+| CurrentUser | User actually connected to the computer |
+| LocalMachine | Local Machine used |
+| UserPolicy | All local user policy | 
+| MachinePolicy | All Machine policy |
        
                      
 #### Les valeurs possibles de la politique sont
