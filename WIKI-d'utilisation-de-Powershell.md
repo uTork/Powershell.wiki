@@ -175,11 +175,11 @@
 [Suppression de permissions distant]:https://github.com/uTork/PowerShell/wiki/Gestion-des-partages-Windows#suppression-de-permissions-sur-le-partage-power-de-lordinateur-distant-non-ntfs
 
 <!---Lien pour les commandes de découvertes -->
-[get_command]: https://github.com/uTork/PowerShell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D-
-[get_help]: https://github.com/uTork/PowerShell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D-
-[get_member]: https://github.com/uTork/PowerShell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D-
-[get_psdrive]: https://github.com/uTork/PowerShell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D-
-[get_module]: https://github.com/uTork/PowerShell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D-
+[get_command]: https://github.com/uTork/Powershell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D
+[get_help]: https://github.com/uTork/Powershell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D
+[get_member]: https://github.com/uTork/Powershell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D
+[get_psdrive]: https://github.com/uTork/Powershell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D
+[get_module]: https://github.com/uTork/Powershell/wiki/Les-commandes-de-%E2%80%9CD%C3%A9couverte%E2%80%9D
                
 <!---Lien pour le Registre de Windows -->
 [Lister les clés de registre]: https://github.com/uTork/PowerShell/wiki/Base-de-registre-Windows#pour-acc%C3%A9der-au-registre-de-windows-vous-devez-utiliser-la-commande--get-childitem-
