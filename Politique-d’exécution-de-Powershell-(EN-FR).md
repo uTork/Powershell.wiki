@@ -27,7 +27,7 @@ Get-ExecutionPolicy -List
 | MachinePolicy | All Machine policy |
        
                      
-#### Les valeurs possibles de la politique sont
+#### Les valeurs possibles de la politique / Possible values of politics
 | Valeurs | Description |
 | -------- | ------- |
 | Restricted | on ne peut pas exécuter des scripts Powershell |
