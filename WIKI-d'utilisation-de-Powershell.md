@@ -113,8 +113,8 @@
 |[Envoie de courriel avec tableau HTML][Courriel3]|
 
 <!---Lien pour pour le menu-->
-[Découverte]: https://github.com/uTork/Powershell/wiki/WIKI-d'utilisation-de-Powershell#dutilisation-de-powershell
-[operation]: https://github.com/uTork/PowerShell/wiki/Home#op%C3%A9ration-sur-les-fichiers-et-dossiers
+[Découverte]: https://github.com/uTork/Powershell/wiki/WIKI-d'utilisation-de-Powershell#les-commandes-de-d%C3%A9couverte-tr%C3%A8s-importantes
+[operation]: https://github.com/uTork/Powershell/wiki/WIKI-d'utilisation-de-Powershell#op%C3%A9ration-sur-les-fichiers-et-dossiers
 [Foreach]: https://github.com/uTork/PowerShell/wiki/Home#le-boucles-foreach-object-foreach-loop
 [registre]: https://github.com/uTork/PowerShell/wiki/Home#le-registre-de-windows
 [disques]: https://github.com/uTork/PowerShell/wiki/Home#gestion-des-disques-et-partitions-windows-8-2012-et-
