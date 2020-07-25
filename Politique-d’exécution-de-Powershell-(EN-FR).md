@@ -1,7 +1,9 @@
 FR
+
 Pour exécuter des scripts Powershell (i.e. fichier ps1) sur une machine, il faut que la politique d’exécution du système le permette. Cette politique n’est pas vraiment un élément de sécurité mais juste un dispositif pour éviter d’exécuter du code Powershell par inadvertance.
 
 EN
+
 To run Powershell scripts (i.e. ps1 file) on a machine, the system's execution policy must allow it. This policy is not really a security feature, but just a device to prevent inadvertent execution of powershell code.
 
 #### Pour autoriser l'éxécution de script globalement sur votre serveur ou ordinateur. Il faut éxécuter:  
