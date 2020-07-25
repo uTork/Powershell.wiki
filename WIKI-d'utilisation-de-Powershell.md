@@ -139,12 +139,12 @@
 
 
 <!---Lien pour pour la gestion des utilisateurs et groupe locaux -->
-[Lister les utilisateurs]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#lister-les-utilisateurs-locaux
-[Création d’un utilisateur]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#cr%C3%A9ation-dun-utilisateur-local
-[Renommer un utilisateur]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#renommer-un-utilisateur-local
-[Changer les propriétés d’un utilisateur]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#changer-les-propri%C3%A9t%C3%A9s-dun-utilisateur-local
-[Activer un utilisateur]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#activer-un-utilisateur-local
-[Désactiver un utilisateur]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#d%C3%A9sactiver-un-utilisateur-local
+[Lister les utilisateurs]: https://github.com/uTork/Powershell/wiki/Gestion-des-utilisateurs-et-groupes-locaux-(Windows-8,-2012-et--)#lister-les-utilisateurs-locaux
+[Création d’un utilisateur]: https://github.com/uTork/Powershell/wiki/Gestion-des-utilisateurs-et-groupes-locaux-(Windows-8,-2012-et--)#cr%C3%A9ation-dun-utilisateur-local
+[Renommer un utilisateur]: https://github.com/uTork/Powershell/wiki/Gestion-des-utilisateurs-et-groupes-locaux-(Windows-8,-2012-et--)#renommer-un-utilisateur-local
+[Changer les propriétés d’un utilisateur]: https://github.com/uTork/Powershell/wiki/Gestion-des-utilisateurs-et-groupes-locaux-(Windows-8,-2012-et--)#changer-les-propri%C3%A9t%C3%A9s-dun-utilisateur-local
+[Activer un utilisateur]: https://github.com/uTork/Powershell/wiki/Gestion-des-utilisateurs-et-groupes-locaux-(Windows-8,-2012-et--)#activer-un-utilisateur-local
+[Désactiver un utilisateur]: https://github.com/uTork/Powershell/wiki/Gestion-des-utilisateurs-et-groupes-locaux-(Windows-8,-2012-et--)#d%C3%A9sactiver-un-utilisateur-local
 [Lister les groupes]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#lister-les-groupes-locaux
 [Création d'un groupe]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#cr%C3%A9ation-dun-groupe-local
 [Renommer un groupe]: https://github.com/uTork/PowerShell/wiki/Gestion--des-utilisateurs-et-groupes-locaux-%28Windows-8%2C-2012-et-%2B%29#renommer-un-groupe-local
