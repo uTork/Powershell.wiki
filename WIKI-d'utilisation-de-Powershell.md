@@ -206,11 +206,11 @@
 [Déplacement_fichier]: https://github.com/uTork/PowerShell/wiki/Op%C3%A9ration-sur-les-fichiers-et-dossiers#fichiers--d%C3%A9placement
 
 <!---Lien pour la gestion des dsiques ou partitions de Windows -->
-[Afficher les partitions]: https://github.com/uTork/PowerShell/wiki/Gestion-des-disques-et-partitions-%28Windows-8%2C-2012-et-%2B%29-#commande--get-partition
-[Créer une partition]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)
-[Redimensionner les partitions]: https://github.com/uTork/PowerShell/wiki/Gestion-des-disques-et-partitions-%28Windows-8%2C-2012-et-%2B%29-#commande--resize-partition
-[Supprimer une partitions]: https://github.com/uTork/PowerShell/wiki/Gestion-des-disques-et-partitions-%28Windows-8%2C-2012-et-%2B%29-#commande--remove-partition
-[Partition à distance]: https://github.com/uTork/PowerShell/wiki/Gestion-des-disques-et-partitions-%28Windows-8%2C-2012-et-%2B%29-#gestion-des-disques-et-partitions-%C3%A0-distance
+[Afficher les partitions]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)#commande--get-partition
+[Créer une partition]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)#commande--new-partition
+[Redimensionner les partitions]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)#commande--resize-partition
+[Supprimer une partitions]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)#commande--remove-partition
+[Partition à distance]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)#gestion-des-disques-et-partitions-%C3%A0-distance
 
 
 
