@@ -44,13 +44,13 @@ $sshkeyfingerprint = "ssh-ed25519 256 dXJkkP6V2VVmyfy1TxYQlbQsrhXbbayq/cws8jwMz2
 # Protocole (FTP,SFTP)
 $protocole = "SFTP"
 
-# Winscp Session options
+# Winscp Session options / Création des options de la session WinSCP
 $session_options = New-WinSCPSessionOption -HostName $srv -Credential $credential -FtpMode $ftpmode -PortNumber $port -Protocol $protocole -SshHostKeyFingerprint $sshkeyfingerprint 
 
-# Active Connexion to SFTP Server
+# Active Connexion to SFTP Server / Activation de la connexion au serveur SFTP dans une variable.
 $connexion = New-WinSCPSession -SessionOption $session_options -SessionLogPath $log
 ```
-Upload files to the server
+Upload files to the server / Téléverser des fichiers sur le serveur distant
 ```Powershell
 # upload folder
 $upload = "C:\power\upload\"
@@ -63,7 +63,7 @@ Send-WinSCPItem -LocalPath $file -WinSCPSession $connexion
 
 }
 ```
-Download files from the server
+Download files from the server / Téléchargement de fichiers à partir du serveur
 ```Powershell
 # Download folder
 $download = "C:\power\download\"
@@ -76,7 +76,7 @@ Receive-WinSCPItem -RemotePath $file -WinSCPSession $connexion -LocalPath $downl
 
 }
 ```
-Close the Winscp SFTP connexion
+Close the Winscp SFTP connexion / Fermeture de la session WINSCP
 ```Powershell
 Remove-WinSCPSession -WinSCPSession $connexion
 ```
