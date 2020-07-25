@@ -4,7 +4,7 @@
 ### Les Prérequis
 
 - [Suivre la formation certifié Microsoft PowerShell Basic](https://www.edx.org/course/windows-powershell-basics-1)
-- [Politique d'éxécution (à configurer avant de commencer à travailler en powershell)](<https://github.com/uTork/PowerShell/wiki/Politique-d%E2%80%99ex%C3%A9cution-de-Powershell>)
+- [Politique d'éxécution (à configurer avant de commencer à travailler en powershell)](<https://github.com/uTork/Powershell/wiki/Politique-d%E2%80%99ex%C3%A9cution-de-Powershell-(EN-FR)>)
 <br/>
 
 | Le Wiki |
