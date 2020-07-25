@@ -30,9 +30,9 @@ Get-ExecutionPolicy -List
 #### Les valeurs possibles de la politique / Possible values of politics
 | Valeurs | Description |
 | -------- | ------- |
-| Restricted | on ne peut pas exécuter des scripts Powershell |
-| AllSigned | pour s’exécuter les scripts doivent être signés par un éditeur de confiance. |
-| RemoteSigned | les scripts écrits localement sont autorisés en revanche les scripts téléchargés doivent être signés par un éditeur de     confiance. Il est possible d’autoriser les scripts téléchargés et non signés en utilisant la cmdlet Unblock-File.* |
-| Unrestricted | tous les scripts peuvent être exécutés. Un message d’avertissement est affiché lors de l’exécution de scripts téléchargés informant des risques. |
-| ByPass | aucune vérification n’est effectuée, tous les scripts peuvent être exécutés |
+| Restricted | on ne peut pas exécuter des scripts Powershell / we cannot run Powershell scripts |
+| AllSigned | pour s’exécuter les scripts doivent être signés par un éditeur de confiance. / To run scripts must be signed by a trusted editor. |
+| RemoteSigned | les scripts écrits localement sont autorisés en revanche les scripts téléchargés doivent être signés par un éditeur de confiance. Il est possible d’autoriser les scripts téléchargés et non signés en utilisant la cmdlet Unblock-File.* / Scripts written locally are allowed, however, downloaded scripts must be signed by a trusted editor. Downloaded and unsigned scripts can be authorized using the Unblock-File cmdlet. * |
+| Unrestricted | tous les scripts peuvent être exécutés. Un message d’avertissement est affiché lors de l’exécution de scripts téléchargés informant des risques. / All scripts can be executed. A warning message is displayed when running downloaded scripts advising of the risks. |
+| ByPass | Aucune vérification n’est effectuée, tous les scripts peuvent être exécutés. / No verification is performed, all scripts can be executed.|
 
