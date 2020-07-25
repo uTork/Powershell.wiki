@@ -6,7 +6,7 @@ EN
 
 To run Powershell scripts (i.e. ps1 file) on a machine, the system's execution policy must allow it. This policy is not really a security feature, but just a device to prevent inadvertent execution of powershell code.
 
-#### Pour autoriser l'éxécution de script globalement sur votre serveur ou ordinateur. Il faut éxécuter:  
+#### Pour autoriser l'éxécution de script globalement sur votre serveur ou ordinateur. | To allow script execution globally on your server or computer.
 ```powershell
 Set-ExecutionPolicy Unrestricted
 ```
