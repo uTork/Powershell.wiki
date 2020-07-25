@@ -132,9 +132,9 @@
 
 
 <!---Lien pour pour les exemple de boucle foreach-->
-[Exemple 1 lien]: https://github.com/uTork/PowerShell/wiki/Le-boucles-Foreach-Object-%28foreach-loop%29-#exemple-1
-[Exemple 2 lien]: https://github.com/uTork/PowerShell/wiki/Le-boucles-Foreach-Object-%28foreach-loop%29-#exemple-2
-[exemple 3 lien]: https://github.com/uTork/PowerShell/wiki/Le-boucles-Foreach-Object-%28foreach-loop%29-#exemple-3
+[Exemple 1 lien]: https://github.com/uTork/Powershell/wiki/Le-boucles-Foreach-Object-(foreach-loop)#exemple-1
+[Exemple 2 lien]: https://github.com/uTork/Powershell/wiki/Le-boucles-Foreach-Object-(foreach-loop)#exemple-2
+[exemple 3 lien]: https://github.com/uTork/Powershell/wiki/Le-boucles-Foreach-Object-(foreach-loop)#exemple-3
 
 
 
