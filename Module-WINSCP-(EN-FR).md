@@ -1,10 +1,10 @@
 EN
 
-This module use the Winscp assembly. You dont have to install any other software. This module give all the winscp functionnality.
+This module use the Winscp assembly. You dont have to install WinSCP on the script server. This module give all the winscp functionnality.
 
 FR
 
-Ce module utilise l'assemblage Winscp. Vous n'avez pas besoin d'installer d'autres logiciels. Ce module donne toutes les fonctionnalités winscp.
+Ce module utilise l'assemblage Winscp. Vous n'avez pas besoin d'installer WINSCP pour l'éxécuter sur le serveur de script. Ce module donne toutes les fonctionnalités winscp.
 
 Prerequisites: **Powershell 5.1**
 
