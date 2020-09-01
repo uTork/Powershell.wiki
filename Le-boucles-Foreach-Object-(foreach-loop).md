@@ -27,6 +27,7 @@ $fichier_nom_serveur = "C:\POWER\server.txt"
 ### Importation de la liste des serveurs dans la variable
 $liste_de_serveur = get-content -Path $fichier_nom_serveur
 
+### Début de la boucle(loop).
 foreach($serveur in $liste_de_serveur){
 
 
