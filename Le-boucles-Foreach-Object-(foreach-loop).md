@@ -21,10 +21,10 @@ Boucle Foreach pour tester le dossier sur chaques serveurs de liste
 ### Dossier que l'on veut valider sur le disque c:\
 $dossier_windows = "c:\windows"
 
-### Fichier qui contient la liste des serveurs
+### Fichier qui contient la liste des noms des serveurs
 $fichier_nom_serveur = "C:\POWER\server.txt"
 
-### Importation de la liste des serveurs en mémoire dans la variable
+### Importation de la liste des serveurs dans la variable
 $liste_de_serveur = get-content -Path $fichier_nom_serveur
 
 foreach($serveur in $liste_de_serveur){
