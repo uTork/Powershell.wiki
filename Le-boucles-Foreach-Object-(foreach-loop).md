@@ -7,7 +7,7 @@ Exemple: Une liste de serveur dans un fichier texte.
 
 Nous voulons vérifier que le dossier Windows existe bien sur le disque c:\ des serveurs.
 
-Fichier texte contenant le nom des serveur. c:\power\Serveur.txt
+Fichier texte contenant les noms des serveurs. c:\power\Serveur.txt
 ```Text
 SDRTFR-DC01
 SDRTFR-DC02
