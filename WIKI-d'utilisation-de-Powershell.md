@@ -91,6 +91,7 @@
 ### Envoie de Courriel électronique via SMTP
 | Exemples |
 | -------- |
+|[Office 365][Courriel6]
 |[Courriel simple][Courriel1]|
 |[Destinataire multiple avec pièce jointe][Courriel2]|
 |[Envoie courriel aux membres d'une unité d'organisation Active Directory][courriel4]|
@@ -114,6 +115,7 @@
 [Courriel3]: https://github.com/uTork/PowerShell/wiki/Envoi-de-Courriel#envoyer-un-courriel-avec-un-tableau-html
 [courriel4]: https://github.com/uTork/PowerShell/wiki/Envoi-de-Courriel#envoyer-un-courriel-aux-utilisateur-dune-unit%C3%A9-dorganisation-active-directory
 [courriel5]: https://github.com/uTork/PowerShell/wiki/Envoi-de-Courriel#envoie-de-courriel-aux-membres-dun-groupe-de-s%C3%A9curit%C3%A9-active-directory
+[courriel5]:https://github.com/uTork/Powershell/wiki/Envoi-de-Courriel#pour-envoyer-un-courriel-office-365-smtp
 
 
 <!---Lien pour pour les exemple de boucle foreach-->
@@ -190,7 +192,7 @@
 [Copie_fichier]: https://github.com/uTork/PowerShell/wiki/Op%C3%A9ration-sur-les-fichiers-et-dossiers#fichiers--copie
 [Déplacement_fichier]: https://github.com/uTork/PowerShell/wiki/Op%C3%A9ration-sur-les-fichiers-et-dossiers#fichiers--d%C3%A9placement
 
-<!---Lien pour la gestion des dsiques ou partitions de Windows -->
+<!---Lien pour la gestion des disques ou partitions de Windows -->
 [Afficher les partitions]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)#commande--get-partition
 [Créer une partition]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)#commande--new-partition
 [Redimensionner les partitions]: https://github.com/uTork/Powershell/wiki/Gestion-des-disques-et-partitions-(Windows-8,-2012-et--)#commande--resize-partition
