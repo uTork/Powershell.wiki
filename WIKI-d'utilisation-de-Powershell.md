@@ -115,7 +115,7 @@
 [Courriel3]: https://github.com/uTork/PowerShell/wiki/Envoi-de-Courriel#envoyer-un-courriel-avec-un-tableau-html
 [courriel4]: https://github.com/uTork/PowerShell/wiki/Envoi-de-Courriel#envoyer-un-courriel-aux-utilisateur-dune-unit%C3%A9-dorganisation-active-directory
 [courriel5]: https://github.com/uTork/PowerShell/wiki/Envoi-de-Courriel#envoie-de-courriel-aux-membres-dun-groupe-de-s%C3%A9curit%C3%A9-active-directory
-[courriel5]:https://github.com/uTork/Powershell/wiki/Envoi-de-Courriel#pour-envoyer-un-courriel-office-365-smtp
+[courriel6]:https://github.com/uTork/Powershell/wiki/Envoi-de-Courriel#pour-envoyer-un-courriel-office-365-smtp
 
 
 <!---Lien pour pour les exemple de boucle foreach-->
