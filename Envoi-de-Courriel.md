@@ -1,5 +1,21 @@
 Pour envoyer des courriels vous devez disposer d’un serveur SMTP pour les relayer vers le destinataire. Vous devez utiliser le serveur SMTP interne de votre client et faire autoriser le serveur sur laquelle vous exécuter le script.
 
+### Pour envoyer un courriel Office 365 SMTP
+  
+$user = "pinatubo@hawai.com"
+$password = ConvertTo-SecureString "Coconut3243!" -AsPlainText -Force
+$cred= New-Object System.Management.Automation.PSCredential ($user,$password)
+
+$smtp = "smtp.office365.com"
+$port = "587"
+$subject = "Le sujet du jour"
+$body = "text in the message"
+$from = $user
+$to = tondeuse@mail.com"
+
+Send-MailMessage -To $to -from $from -Subject $subject -Body $body -BodyAsHtml -smtpserver $smtp -usessl -Credential $cred -Port $port 
+
+
 ### Pour envoyer un simple courriel
 
 ```Powershell
