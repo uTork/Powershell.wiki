@@ -91,7 +91,7 @@
 ### Envoie de Courriel électronique via SMTP
 | Exemples |
 | -------- |
-|[Office 365][Courriel6]
+|[Office 365][Courriel6]|
 |[Courriel simple][Courriel1]|
 |[Destinataire multiple avec pièce jointe][Courriel2]|
 |[Envoie courriel aux membres d'une unité d'organisation Active Directory][courriel4]|
