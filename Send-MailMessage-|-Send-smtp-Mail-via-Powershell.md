@@ -1,7 +1,7 @@
 Prerequesites: SMTP Server | Powershell ISE/Powershell
 
-```Powershell
 ## Ofccie 365 simple mail
+```Powershell
 $smtp = "smtp.office365.com"
 $port = "587"
 $subject = "Le sujet du jour"
