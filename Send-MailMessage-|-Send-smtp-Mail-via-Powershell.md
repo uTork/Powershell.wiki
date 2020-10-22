@@ -1,5 +1,16 @@
 Prerequesites: SMTP Server | Powershell ISE/Powershell
 
+```Powershell
+## Ofccie 365 simple mail
+$smtp = "smtp.office365.com"
+$port = "587"
+$subject = "Le sujet du jour"
+$body = "text in the message"
+$from = $user
+$to = tondeuse@mail.com"
+
+Send-MailMessage -To $to -from $from -Subject $subject -Body $body -BodyAsHtml -smtpserver $smtp -usessl -Credential $cred -Port $port
+```
 
 ## Send simple email
 ```Powershell
