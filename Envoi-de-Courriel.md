@@ -12,7 +12,7 @@ $port = "587"
 $subject = "Le sujet du jour"
 $body = "text in the message"
 $from = $user
-$to = tondeuse@mail.com"
+$to = "tondeuse@mail.com"
 
 Send-MailMessage -To $to -from $from -Subject $subject -Body $body -BodyAsHtml -smtpserver $smtp -usessl -Credential $cred -Port $port 
 ```
