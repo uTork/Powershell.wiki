@@ -2,14 +2,18 @@ Prerequesites: SMTP Server | Powershell ISE/Powershell
 
 ## Ofccie 365 simple mail
 ```Powershell
+$user = "pinatubo@hawai.com"
+$password = ConvertTo-SecureString "Coconut3243!" -AsPlainText -Force
+$cred= New-Object System.Management.Automation.PSCredential ($user,$password)
+
 $smtp = "smtp.office365.com"
 $port = "587"
 $subject = "Le sujet du jour"
 $body = "text in the message"
 $from = $user
-$to = tondeuse@mail.com"
+$to = "tondeuse@mail.com"
 
-Send-MailMessage -To $to -from $from -Subject $subject -Body $body -BodyAsHtml -smtpserver $smtp -usessl -Credential $cred -Port $port
+Send-MailMessage -To $to -from $from -Subject $subject -Body $body -BodyAsHtml -smtpserver $smtp -usessl -Credential $cred -Port $port 
 ```
 
 ## Send simple email
