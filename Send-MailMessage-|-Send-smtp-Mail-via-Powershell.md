@@ -1,6 +1,6 @@
 Prerequesites: SMTP Server | Powershell ISE/Powershell
 
-## Ofccie 365 simple mail
+## Oficce 365 simple mail
 ```Powershell
 $user = "pinatubo@hawai.com"
 $password = ConvertTo-SecureString "Coconut3243!" -AsPlainText -Force
