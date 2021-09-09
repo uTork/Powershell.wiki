@@ -3,7 +3,7 @@ Pour envoyer des courriels vous devez disposer d’un serveur SMTP pour les rela
 ### Pour envoyer un courriel Office 365 SMTP
 
 ```Powershell  
-$user = "pinatubo@hawai.com"
+$user = "Bob@hawai.com"
 $password = ConvertTo-SecureString "Coconut3243!" -AsPlainText -Force
 $cred= New-Object System.Management.Automation.PSCredential ($user,$password)
 
@@ -12,7 +12,7 @@ $port = "587"
 $subject = "Le sujet du jour"
 $body = "text in the message"
 $from = $user
-$to = "tondeuse@mail.com"
+$to = "yoan@mail.com"
 
 Send-MailMessage -To $to -from $from -Subject $subject -Body $body -BodyAsHtml -smtpserver $smtp -usessl -Credential $cred -Port $port 
 ```
